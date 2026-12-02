@@ -44,7 +44,7 @@ A estrutura principal foi mantida em oito frentes:
 
 ## Como navegar
 
-Comece pela página [Sobre o Atendi](https://os.atendi.com.br/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral) para acompanhar o caminho de um pedido na plataforma.
+Comece pela página [Sobre o Atendi](https://os.atendi.com.br/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral) para acompanhar o caminho de um pedido na plataforma.
 
 Depois avance para os documentos especificos do assunto que deseja consultar.
 
@@ -56,7 +56,7 @@ Quando um assunto passar a exigir capturas de tela ou outras imagens, a pasta `i
 
 ## Conteudos relacionados
 
-- [Primeiros Passos](./01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
+- [Primeiros Passos](./01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
 - [Canais de entrada](./02-canais-de-entrada/canais-de-entrada-visao-geral.md)
 - [Gestao de pedidos](./03-gestao-de-pedidos/gestao-pedidos-visao-geral.md)
 - [Gestao + IA](./04-gestao-ia/gestao-ia-visao-geral.md)

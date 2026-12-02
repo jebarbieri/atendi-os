@@ -17,12 +17,12 @@ palavras_chave:
   - conhecer o Atendi OS
   - documentação do produto
 atualizado_em: 2026-12-02
-pagina_url: https://os.atendi.com.br/01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao
+pagina_url: https://os.atendi.com.br/01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao
 ---
 # Primeiros Passos
 
 Se você está conhecendo o Atendi OS, comece pelo caminho de um pedido. Depois, experimente o sistema em uma loja de demonstração.
 
-- Entenda como uma venda conecta o atendimento, a equipe da loja e a gestão. [Sobre o Atendi](https://os.atendi.com.br/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral)
-- Instale o Atendi OS e experimente uma venda na loja de demonstração. [Download e instalação](https://os.atendi.com.br/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao)
-- Tire dúvidas sobre o PDV, os módulos e como começar por etapas. [FAQ de produto](https://os.atendi.com.br/01-visao-geral/faq-produto/faq-produto-atendi-os)
+- Entenda como uma venda conecta o atendimento, a equipe da loja e a gestão. [Sobre o Atendi](https://os.atendi.com.br/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral)
+- Instale o Atendi OS e experimente uma venda na loja de demonstração. [Download e instalação](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao)
+- Tire dúvidas sobre o PDV, os módulos e como começar por etapas. [FAQ de produto](https://os.atendi.com.br/01-primeiros-passos/faq-produto/faq-produto-atendi-os)

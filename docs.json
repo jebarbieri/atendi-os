@@ -11,11 +11,27 @@
   "redirects": [
     {
       "source": "/01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais",
-      "destination": "/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao"
+      "destination": "/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao"
     },
     {
       "source": "/01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja",
-      "destination": "/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral"
+      "destination": "/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral"
+    },
+    {
+      "source": "/01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao",
+      "destination": "/01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao"
+    },
+    {
+      "source": "/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral",
+      "destination": "/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral"
+    },
+    {
+      "source": "/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao",
+      "destination": "/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao"
+    },
+    {
+      "source": "/01-visao-geral/faq-produto/faq-produto-atendi-os",
+      "destination": "/01-primeiros-passos/faq-produto/faq-produto-atendi-os"
     }
   ],
   "navigation": {
@@ -28,11 +44,11 @@
       },
       {
         "group": "01. Primeiros Passos",
-        "root": "01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao",
+        "root": "01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao",
         "pages": [
-          "01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral",
-          "01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao",
-          "01-visao-geral/faq-produto/faq-produto-atendi-os"
+          "01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral",
+          "01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao",
+          "01-primeiros-passos/faq-produto/faq-produto-atendi-os"
         ]
       },
       {

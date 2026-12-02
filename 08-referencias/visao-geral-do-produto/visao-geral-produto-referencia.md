@@ -44,5 +44,5 @@ A leitura recomendada pela base atual e a de um sistema operacional da loja, e n
 
 ## Conteudos relacionados
 
-- [Sobre o Atendi](../../01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral.md)
+- [Sobre o Atendi](../../01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral.md)
 - [Plataforma operacional](../plataforma-operacional/plataforma-operacional-referencia.md)
