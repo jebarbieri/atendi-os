@@ -26,15 +26,17 @@ Depois de instalar o Atendi OS, experimente atender um cliente no balcão. Neste
 
 ## Antes de começar
 
-Tenha a loja de demonstração preparada e a senha de acesso ao PDV em mãos. No Atendi OS, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**.
+Com a loja de demonstração preparada, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**.
 
 ## Passo a passo
 
 ### 1. Entre no PDV
 
-<img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp" alt="Formulário Acesso ao PDV com os campos de acesso e o botão Entrar" width="380" />
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp" alt="Tela Acesso ao PDV com o usuário de teste Benedito, o campo de senha e o botão Entrar" width="380" />
+</div>
 
-Na tela **Acesso ao PDV**, confira o nome no primeiro campo, digite a senha no campo abaixo e clique em **Entrar**. O navegador abre o catálogo de produtos.
+Na tela **Acesso ao PDV** da loja de demonstração, use o usuário de teste **Benedito** no primeiro campo. No campo de senha, digite **a** (letra minúscula). Clique em **Entrar** para abrir o catálogo de produtos.
 
 ### 2. Encontre o produto
 
@@ -56,7 +58,9 @@ Clique no carrinho para abrir o painel **Pedido Novo**. Confira a indicação **
 
 ### 5. Confira os dados do atendimento
 
-<img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/05-dados-e-retirada.webp" alt="Dados do Cliente e opções de retirada, entrega e consumo no painel do pedido de balcão" width="380" />
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/05-dados-e-retirada.webp" alt="Dados do Cliente e opções de retirada, entrega e consumo no painel do pedido de balcão" width="380" />
+</div>
 
 Role o painel até **Dados do Cliente**. Para fazer a venda de balcão como **consumidor não identificado**, deixe os campos do cliente em branco. Se quiser identificar o cliente, preencha os dados dele nessa seção.
 
@@ -64,13 +68,17 @@ Para seguir o exemplo, mantenha **Retirar no local** e confira a mensagem **Voc�
 
 ### 6. Envie o pedido
 
-<img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/06-enviar-pedido.webp" alt="Campo Como vai pagar o pedido? com Crédito Elo e botão Enviar pedido" width="380" />
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/06-enviar-pedido.webp" alt="Campo Como vai pagar o pedido? com Crédito Elo e botão Enviar pedido" width="380" />
+</div>
 
 Em **Como vai pagar o pedido?**, confira a forma de pagamento. Na tela de exemplo aparece **Entrega | Crédito Elo**. Use a lupa ao lado do campo para escolher a forma usada na venda. Clique em **Enviar pedido**. No alto do painel, **Pedido Novo** passa a exibir o número do pedido.
 
 ### 7. Feche a conta
 
-<img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/07-fechar-conta.webp" alt="Pedido 2003 com campo de forma de pagamento, valor a pagar de 4,00, uma parcela e botão Fechar conta" width="380" />
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/07-fechar-conta.webp" alt="Pedido 2003 com campo de forma de pagamento, valor a pagar de 4,00, uma parcela e botão Fechar conta" width="380" />
+</div>
 
 Anote o número ao lado de **Pedido**. No exemplo, é **2003**. Se o campo **Como vai pagar o pedido?** estiver vazio, selecione a forma de pagamento. Confira o **Valor a pagar**, o **Desconto** e o número de **Parcelas**. Neste exemplo, o cliente paga 4 reais em uma parcela, sem desconto. Clique em **Fechar conta**.
 
