@@ -41,19 +41,17 @@ Quando o download terminar, abra o arquivo **atendi.exe** pela lista de download
 
 ![Tela Vamos preparar sua loja com sete opções de segmento](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/03-escolher-segmento.png)
 
-Na tela **Vamos preparar sua loja**, clique no segmento mais próximo do seu negócio. Para testar uma mercearia, por exemplo, escolha **Mercado / Conveniência**. O Atendi começa a preparar os produtos e as imagens da demonstração.
+Na tela **Vamos preparar sua loja**, clique no segmento mais próximo do seu negócio. Para testar uma mercearia, por exemplo, escolha **Mercado / Conveniência**.
 
-![Sequência de preparação da demonstração com a criação de imagens, a criação de produtos e a confirmação de conclusão](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/04-preparacao-da-loja.png)
-
-Aguarde a mensagem **Tudo pronto! Sua loja já pode ser acessada.** Ela indica que o catálogo de exemplo está pronto para uso.
+> **Preparação da loja** — O Atendi cria as imagens e os produtos do segmento escolhido. Aguarde a mensagem **“Tudo pronto! Sua loja já pode ser acessada.”** para seguir para a simulação.
 
 ## 3. Simule a chegada de três pedidos
 
-![Janela Tudo pronto pra começar com os três canais e o botão Simular pedidos](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/05-simular-pedidos.png)
+![Tela completa do Atendi OS com o botão Simular pedidos e as opções de balcão, loja online e autoatendimento](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/05-simular-pedidos.png)
 
 Clique em **Simular pedidos**. A demonstração cria um pedido de balcão, um da loja online e um de autoatendimento. Assim, você vê como vendas de canais diferentes chegam à mesma tela.
 
-![Aviso Os pedidos chegaram exibido durante a simulação](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/06-pedidos-recebidos.png)
+![Tela completa de Pedidos em andamento com os três pedidos simulados e o aviso Os pedidos chegaram!](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/06-pedidos-recebidos.png)
 
 Quando aparecer **Os pedidos chegaram!**, confira os três registros em **Pedidos em andamento**. A coluna **Observações** identifica o canal de origem de cada um.
 
@@ -61,6 +59,11 @@ Quando aparecer **Os pedidos chegaram!**, confira os três registros em **Pedido
 
 Para registrar um pedido por conta própria, acesse **Canais de Entrada**.
 
-![Detalhes do painel de canais com Ponto de Venda selecionado e o botão verde Abrir](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/07-abrir-ponto-de-venda.png)
+![Painel Canais de Entrada com os sete canais visíveis, Ponto de Venda selecionado e o botão Abrir](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/07-abrir-ponto-de-venda.png)
 
-Em **Canais da Equipe**, selecione **Ponto de Venda** e clique em **Abrir**. Use um produto do catálogo de demonstração para fazer sua primeira venda. [Veja o passo a passo da venda no PDV](https://os.atendi.com.br/02-canais-de-entrada/pdv/realizar-venda/pdv-realizar-venda).
+O painel organiza os canais em dois grupos.
+
+- **Canais da Equipe** reúne Ponto de Venda e Atendi Mobile.
+- **Canais do Cliente** reúne Loja Online, QR Code Mesa, QR Code Balcão, Totem e Self Checkout.
+
+Para a venda no balcão, selecione **Ponto de Venda** e clique em **Abrir**. Use um produto do catálogo de demonstração para fazer sua primeira venda. [Veja o passo a passo da venda no PDV](https://os.atendi.com.br/02-canais-de-entrada/pdv/realizar-venda/pdv-realizar-venda).
