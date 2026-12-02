@@ -32,4 +32,4 @@ Imagine uma cafeteria que recebe pedidos no balcão e na loja online. Acompanhe 
 2. **Gestão de pedidos.** A cozinha consulta a fila de preparo. Pelo status do pedido, o atendente acompanha o andamento e sabe quando o sanduíche está pronto para retirada.
 3. **Gestão + IA.** A venda concluída entra nos relatórios da loja. No fim do dia, a gerente pode consultar quantos sanduíches vendeu e planejar a compra de ingredientes. Essa parte da plataforma também reúne estoque, financeiro, automações e recursos de inteligência artificial.
 
-Sua loja pode começar pelo canal que já usa e acrescentar outros conforme o negócio cresce. [Conheça as soluções do Atendi OS](https://os.atendi.com.br/01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais).
+Sua loja pode começar pelo canal que já usa e acrescentar outros conforme o negócio cresce. [Veja como instalar o Atendi OS e experimentar a loja de demonstração](https://os.atendi.com.br/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao).

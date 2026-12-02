@@ -2,8 +2,8 @@
 id: produto.visao-geral.documentacao
 titulo: Primeiros Passos
 title: Primeiros Passos
-descricao: Conheça a plataforma, explore suas soluções e tire as primeiras dúvidas sobre o Atendi OS.
-description: Conheça a plataforma, explore suas soluções e tire as primeiras dúvidas sobre o Atendi OS.
+descricao: Conheça a plataforma, instale a demonstração e tire suas primeiras dúvidas sobre o Atendi OS.
+description: Conheça a plataforma, instale a demonstração e tire suas primeiras dúvidas sobre o Atendi OS.
 tipo: visao-geral
 solucao: visao-geral
 status: publicado
@@ -21,8 +21,8 @@ pagina_url: https://os.atendi.com.br/01-visao-geral/visao-geral-da-documentacao/
 ---
 # Primeiros Passos
 
-Se você está conhecendo o Atendi OS, comece pelo caminho de um pedido. Depois, explore os recursos que fazem sentido para a sua loja.
+Se você está conhecendo o Atendi OS, comece pelo caminho de um pedido. Depois, experimente o sistema em uma loja de demonstração.
 
 - Entenda como uma venda conecta o atendimento, a equipe da loja e a gestão. [Sobre o Atendi](https://os.atendi.com.br/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral)
-- Veja quais recursos atendem a cada etapa. [Soluções oficiais do Atendi OS](https://os.atendi.com.br/01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais)
+- Instale o Atendi OS e experimente uma venda na loja de demonstração. [Download e instalação](https://os.atendi.com.br/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao)
 - Tire dúvidas sobre o PDV, os módulos e como começar por etapas. [FAQ de produto](https://os.atendi.com.br/01-visao-geral/faq-produto/faq-produto-atendi-os)

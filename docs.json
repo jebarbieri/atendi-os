@@ -10,6 +10,10 @@
   },
   "redirects": [
     {
+      "source": "/01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais",
+      "destination": "/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao"
+    },
+    {
       "source": "/01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja",
       "destination": "/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral"
     }
@@ -27,7 +31,7 @@
         "root": "01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao",
         "pages": [
           "01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral",
-          "01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais",
+          "01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao",
           "01-visao-geral/faq-produto/faq-produto-atendi-os"
         ]
       },
