@@ -65,7 +65,7 @@ Na simulação, os três pedidos vieram de lugares diferentes e apareceram na me
 
 Abra **Canais de Entrada** para conhecer as opções da sua loja de demonstração.
 
-![Lista dos sete canais de entrada divididos em Canais da Equipe e Canais do Cliente, com Ponto de Venda selecionado](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/07-abrir-ponto-de-venda.png)
+<img src="https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/07-abrir-ponto-de-venda.png" alt="Lista dos sete canais de entrada divididos em Canais da Equipe e Canais do Cliente, com Ponto de Venda selecionado" width="550" />
 
 Em **Canais da Equipe**, você encontra as opções de venda assistida, como o PDV. Em **Canais do Cliente**, ficam as opções de autoatendimento, como a Loja Online e o QR Code Mesa.
 
