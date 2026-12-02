@@ -1,9 +1,8 @@
 # Summary
 
 * [Produto](produto-visao-geral.md)
-* [01. Visao Geral](01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
-  * [Visao do Atendi OS](01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral.md)
-  * [Arquitetura Operacional da Loja](01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja.md)
+* [01. Primeiros Passos](01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
+  * [Sobre o Atendi](01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral.md)
   * [Solucoes Oficiais do Atendi OS](01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais.md)
   * [FAQ de Produto](01-visao-geral/faq-produto/faq-produto-atendi-os.md)
 * [02. Canais de Entrada](02-canais-de-entrada/canais-de-entrada-visao-geral.md)

@@ -3,3 +3,6 @@ root: ./
 structure:
   readme: produto-visao-geral.md
   summary: SUMMARY.md
+
+redirects:
+  01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja: 01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral.md

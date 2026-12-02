@@ -17,7 +17,7 @@ palavras_chave:
   - base de conhecimento
   - onde encontrar a documentacao
   - estrutura do atendi os
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-02
 ---
 # Base de conhecimento do produto Atendi OS
 
@@ -33,7 +33,7 @@ Ela organiza o conhecimento que precisa funcionar para leitura humana, atendimen
 
 A estrutura principal foi mantida em oito frentes:
 
-- 01. Visao Geral
+- 01. Primeiros Passos
 - 02. Canais de Entrada
 - 03. Gestao de Pedidos
 - 04. Gestao + IA
@@ -44,7 +44,7 @@ A estrutura principal foi mantida em oito frentes:
 
 ## Como navegar
 
-Comece pelos documentos de visao geral para entender o contexto da solucao.
+Comece pela página [Sobre o Atendi](https://os.atendi.com.br/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral) para acompanhar o caminho de um pedido na plataforma.
 
 Depois avance para os documentos especificos do assunto que deseja consultar.
 
@@ -56,7 +56,7 @@ Quando um assunto passar a exigir capturas de tela ou outras imagens, a pasta `i
 
 ## Conteudos relacionados
 
-- [Visao geral da documentacao de produto](./01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
+- [Primeiros Passos](./01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
 - [Canais de entrada](./02-canais-de-entrada/canais-de-entrada-visao-geral.md)
 - [Gestao de pedidos](./03-gestao-de-pedidos/gestao-pedidos-visao-geral.md)
 - [Gestao + IA](./04-gestao-ia/gestao-ia-visao-geral.md)

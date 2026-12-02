@@ -8,6 +8,12 @@
     "light": "#4C8DFF",
     "dark": "#1557B0"
   },
+  "redirects": [
+    {
+      "source": "/01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja",
+      "destination": "/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral"
+    }
+  ],
   "navigation": {
     "groups": [
       {
@@ -17,11 +23,10 @@
         ]
       },
       {
-        "group": "01. Visao Geral",
+        "group": "01. Primeiros Passos",
         "root": "01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao",
         "pages": [
           "01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral",
-          "01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja",
           "01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais",
           "01-visao-geral/faq-produto/faq-produto-atendi-os"
         ]

@@ -1,9 +1,9 @@
 ---
 id: produto.visao-geral.atendi-os
-titulo: Visao do Atendi OS
-title: Visao do Atendi OS
-descricao: Apresenta o que e o Atendi OS, para quem ele foi pensado e como a plataforma conecta a operacao da loja.
-description: Apresenta o que e o Atendi OS, para quem ele foi pensado e como a plataforma conecta a operacao da loja.
+titulo: Sobre o Atendi
+title: Sobre o Atendi
+descricao: Conheça o Atendi OS e acompanhe o caminho de um pedido, da venda à gestão da loja.
+description: Conheça o Atendi OS e acompanhe o caminho de um pedido, da venda à gestão da loja.
 tipo: visao-geral
 solucao: atendi-os
 status: publicado
@@ -13,50 +13,23 @@ publico:
   - equipe
   - ia
 palavras_chave:
-  - o que e o atendi os
-  - visao do atendi os
-  - para quem serve o atendi os
-  - como funciona o atendi os
-atualizado_em: 2026-07-19
+  - o que é o Atendi OS
+  - arquitetura operacional da loja
+  - canais de venda
+  - gestão de pedidos
+atualizado_em: 2026-12-02
+pagina_url: https://os.atendi.com.br/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral
 ---
-# Visao do Atendi OS
+# Sobre o Atendi
 
-## O que e
+O Atendi OS é uma plataforma que reúne as vendas, o atendimento e a gestão de pequenas e médias lojas. As equipes de atendimento e preparo podem acompanhar o mesmo pedido, mesmo quando a venda começa pela internet. Para quem administra a loja, as vendas do dia ajudam a decidir, por exemplo, quais produtos repor.
 
-O Atendi OS e uma plataforma operacional para lojas modernas.
+## Como um pedido percorre a plataforma
 
-Em vez de oferecer apenas um PDV, um ERP ou uma loja online isolada, a proposta do Atendi OS e conectar diferentes frentes da operacao em um unico sistema.
+Imagine uma cafeteria que recebe pedidos no balcão e na loja online. Acompanhe uma venda para entender como as três partes do Atendi se conectam.
 
-## Para quem serve
+1. **Canais de entrada.** Uma cliente escolhe um sanduíche na loja online e faz o pedido para retirada. Se ela preferir comprar no balcão, o atendente registra a venda no ponto de venda (PDV). Nos dois casos, o pedido chega à mesma central.
+2. **Gestão de pedidos.** A cozinha consulta a fila de preparo. Pelo status do pedido, o atendente acompanha o andamento e sabe quando o sanduíche está pronto para retirada.
+3. **Gestão + IA.** A venda concluída entra nos relatórios da loja. No fim do dia, a gerente pode consultar quantos sanduíches vendeu e planejar a compra de ingredientes. Essa parte da plataforma também reúne estoque, financeiro, automações e recursos de inteligência artificial.
 
-A documentacao atual posiciona o produto para pequenas e medias empresas que desejam modernizar a operacao sem aumentar a complexidade do negocio.
-
-Os exemplos mencionados na base atual incluem alimentacao, moda, mercado e conveniencia, eletronicos, esportes, bike shop, beleza, cosmeticos e outros varejos especializados.
-
-## Como funciona na operacao
-
-Todos os canais utilizam a mesma base operacional.
-
-Na pratica, um pedido pode comecar em um canal de venda, seguir para a execucao da loja e depois alimentar a camada de gestao e inteligencia.
-
-## Principais recursos citados nesta base
-
-- canais de venda e atendimento conectados
-- gestao de pedidos
-- recursos de gestao administrativa
-- relatorios, automacoes e IA
-
-## Tutoriais e leituras relacionadas
-
-- [Arquitetura operacional da loja](../arquitetura-operacional-da-loja/arquitetura-operacional-loja.md)
-- [Solucoes oficiais do Atendi OS](../solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais.md)
-- [Canais de entrada](../../02-canais-de-entrada/canais-de-entrada-visao-geral.md)
-
-## Limitacoes conhecidas
-
-A base atual descreve a visao do produto, mas ainda nao detalha jornadas por segmento nem exemplos praticos completos.
-
-## Pendencias de validacao
-
-- Confirmar se todos os segmentos citados continuam na lista oficial de foco comercial.
-- Validar se ERP deve seguir aparecendo como recurso citado de forma ampla ou apenas em contextos especificos.
+Sua loja pode começar pelo canal que já usa e acrescentar outros conforme o negócio cresce. [Conheça as soluções do Atendi OS](https://os.atendi.com.br/01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais).
