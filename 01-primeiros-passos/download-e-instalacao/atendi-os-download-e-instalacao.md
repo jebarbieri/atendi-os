@@ -2,8 +2,8 @@
 id: produto.atendi-os.download-e-instalacao
 titulo: Download e instalação
 title: Download e instalação
-descricao: Baixe o Atendi OS para Windows, instale a demonstração e faça seu primeiro pedido de teste.
-description: Baixe o Atendi OS para Windows, instale a demonstração e faça seu primeiro pedido de teste.
+descricao: Instale o Atendi OS para Windows e acompanhe três pedidos simulados para conhecer a plataforma.
+description: Instale o Atendi OS para Windows e acompanhe três pedidos simulados para conhecer a plataforma.
 tipo: tutorial
 solucao: atendi-os
 status: publicado
@@ -55,15 +55,18 @@ Clique em **Simular pedidos**. A demonstração cria um pedido de balcão, um da
 
 Quando aparecer **Os pedidos chegaram!**, confira os três registros em **Pedidos em andamento**. A coluna **Observações** identifica o canal de origem de cada um.
 
-## 4. Experimente uma venda no balcão
+## 4. Entenda o caminho de uma venda no Atendi OS
 
-Para registrar um pedido por conta própria, acesse **Canais de Entrada**.
+Na simulação, os três pedidos vieram de lugares diferentes e apareceram na mesma fila. As três áreas do menu acompanham esse caminho, do atendimento à gestão da loja.
+
+- **Canais de Entrada** é onde o pedido começa. No balcão, a equipe registra a venda no Ponto de Venda (PDV). Na Loja Online ou no Totem, o próprio cliente escolhe os produtos.
+- **Gestão de Pedidos** reúne os pedidos de todos os canais. É onde a equipe consulta a fila e acompanha cada pedido até a retirada ou a entrega.
+- **Gestão + IA** usa os dados das vendas para ajudar a administrar a loja. Por exemplo, você pode consultar quais produtos mais venderam e usar essa informação para planejar a reposição do estoque.
+
+Abra **Canais de Entrada** para conhecer as opções da sua loja de demonstração.
 
 ![Painel Canais de Entrada com os sete canais visíveis, Ponto de Venda selecionado e o botão Abrir](https://atendi.com.br/atendios/01-primeiros-passos/download-e-instalacao/imagens/07-abrir-ponto-de-venda.png)
 
-O painel organiza os canais em dois grupos.
+Em **Canais da Equipe**, você encontra as opções de venda assistida, como o PDV. Em **Canais do Cliente**, ficam as opções de autoatendimento, como a Loja Online e o QR Code Mesa.
 
-- **Canais da Equipe** reúne Ponto de Venda e Atendi Mobile.
-- **Canais do Cliente** reúne Loja Online, QR Code Mesa, QR Code Balcão, Totem e Self Checkout.
-
-Para a venda no balcão, selecione **Ponto de Venda** e clique em **Abrir**. Use um produto do catálogo de demonstração para fazer sua primeira venda. [Veja o passo a passo da venda no PDV](https://os.atendi.com.br/02-canais-de-entrada/pdv/realizar-venda/pdv-realizar-venda).
+**No próximo tutorial**, você vai usar o Ponto de Venda para registrar sua primeira venda no balcão. [Faça sua primeira venda no PDV](https://os.atendi.com.br/02-canais-de-entrada/pdv/realizar-venda/pdv-realizar-venda).
