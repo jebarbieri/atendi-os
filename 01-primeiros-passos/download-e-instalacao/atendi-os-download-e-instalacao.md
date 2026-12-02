@@ -69,4 +69,4 @@ Abra **Canais de Entrada** para conhecer as opções da sua loja de demonstraç�
 
 Em **Canais da Equipe**, você encontra as opções de venda assistida, como o PDV. Em **Canais do Cliente**, ficam as opções de autoatendimento, como a Loja Online e o QR Code Mesa.
 
-**No próximo tutorial**, você vai usar o Ponto de Venda para registrar sua primeira venda no balcão. [Faça sua primeira venda no PDV](https://os.atendi.com.br/02-canais-de-entrada/pdv/realizar-venda/pdv-realizar-venda).
+**No próximo tutorial**, você vai usar o Ponto de Venda para registrar sua primeira venda no balcão. [Faça sua primeira venda no PDV](https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda).
