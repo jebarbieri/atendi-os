@@ -1,7 +1,7 @@
 # Summary
 
 * [Sobre o Atendi OS](sobre-o-atendi-os.md)
-* [01. Primeiros Passos](01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
+* [Experimente o Atendi](01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
   * [Instale o Atendi e experimente](01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao.md)
   * [Faça sua primeira venda](01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda.md)
   * [Acompanhe e finalize o pedido](01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido.md)

@@ -1,7 +1,7 @@
 ---
 id: produto.visao-geral.documentacao
-titulo: Primeiros Passos
-title: Primeiros Passos
+titulo: Experimente o Atendi
+title: Experimente o Atendi
 descricao: Instale a loja de demonstração e acompanhe uma venda de teste até a conferência do resultado do dia.
 description: Instale a loja de demonstração e acompanhe uma venda de teste até a conferência do resultado do dia.
 tipo: visao-geral
@@ -19,7 +19,7 @@ palavras_chave:
 atualizado_em: 2026-12-03
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao
 ---
-# Primeiros Passos
+# Experimente o Atendi
 
 Use a loja de demonstração para acompanhar uma venda de teste do início ao fim.
 
