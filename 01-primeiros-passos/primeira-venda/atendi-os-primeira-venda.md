@@ -30,7 +30,9 @@ Neste tutorial, você vai usar o Ponto de Venda (PDV) da loja de demonstração 
 
 Com a loja de demonstração preparada, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**.
 
-![Tela inteira de acesso ao PDV com o usuário de teste Benedito e o botão Entrar abaixo da senha](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp)
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp" alt="Tela Acesso ao PDV com o usuário de teste Benedito, o campo de senha e o botão Entrar" width="380" />
+</div>
 
 Na tela **Acesso ao PDV** da loja de demonstração, use o usuário de teste **Benedito** no primeiro campo. No campo de senha, digite **a** (letra minúscula). Clique em **Entrar** para abrir o catálogo de produtos.
 
