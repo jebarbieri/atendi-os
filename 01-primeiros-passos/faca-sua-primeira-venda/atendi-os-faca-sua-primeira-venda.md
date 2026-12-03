@@ -22,13 +22,9 @@ Escolha como você quer registrar seu pedido de teste.
 
 ## Canais da Equipe
 
-<Card title="Ponto de Venda" icon="cart-shopping" horizontal>
+<Card title="Ponto de Venda" icon="cart-shopping" horizontal href="https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda">
 
-No PDV, você registra o pedido para o cliente. Escolha o tipo de atendimento.
-
-- [Venda no balcão](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda)
-- [Venda na mesa](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
-- [Venda para entrega](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
+Registre um pedido de balcão no PDV e confira a comanda em **Pedidos em andamento**.
 
 </Card>
 
