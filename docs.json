@@ -77,6 +77,12 @@
         ]
       },
       {
+        "group": "Comece a usar",
+        "pages": [
+          "comece-a-usar/comece-a-usar"
+        ]
+      },
+      {
         "group": "02. Canais de Entrada",
         "root": "02-canais-de-entrada/canais-de-entrada-visao-geral",
         "pages": [
