@@ -53,23 +53,25 @@ Marque **Gelo**. No exemplo, a água custa R$ 3,00 e o gelo acrescenta R$ 1,00. 
 
 Clique no ícone do carrinho, no canto inferior direito do catálogo. No painel do pedido, confira se aparece uma unidade de **Água Mineral 500ml** com **1 Gelo**.
 
-### 5. Informe o número da mesa
+### 5. Confira o valor do pedido, informe a mesa e envie
 
 <div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/05-informar-numero-da-mesa.webp" alt="Painel com Pedido 4, indicação Mesa e teclado numérico ao lado do botão de envio" width="460" />
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/05-informar-numero-da-mesa.webp" alt="Pedido 4 com a indicação Mesa, total de 4 reais e botão de envio ao lado do teclado numérico" width="460" />
 </div>
 
-Em **Pedido de mesa? Informe o número.**, use o teclado numérico para indicar a mesa atendida. No exemplo, pressione **4**. Antes de enviar, confira se o cabeçalho mostra **Pedido 4** e **Mesa**.
+Confira o **Total** dos itens que você vai enviar. No exemplo, a água com gelo custa **R$ 4,00**.
 
-### 6. Envie o pedido da mesa
+Em **Pedido de mesa? Informe o número.**, use o teclado numérico para informar a mesa atendida. Para a mesa **4**, pressione **4** e confira se o cabeçalho mostra **Pedido 4** e **Mesa**. Em seguida, clique em **Enviar pedido**, o botão com o ícone de avião de papel à direita do teclado.
 
-Clique em **Enviar pedido**, o botão com o ícone de avião de papel à direita do teclado numérico.
+### 6. Confira a conta atualizada da mesa
 
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/06-conferir-conta-da-mesa.webp" alt="Resumo do Pedido 4 da mesa com subtotal de 4 reais, serviços de 40 centavos e total de 4 reais e 40 centavos" width="460" />
 </div>
 
-Confira os valores no resumo da mesa. Na demonstração, **Subtotal** mostra R$ 4,00 pela água com gelo e **Serviços** mostra R$ 0,40. O **Total** da conta é R$ 4,40.
+Após o envio, o PDV atualiza a comanda da mesa. Os itens que você acabou de enviar aparecem junto com os de pedidos anteriores da mesma mesa, e o PDV recalcula os valores da conta.
+
+No exemplo, a água com gelo é o primeiro item da mesa **4**. Confira o **Subtotal** de R$ 4,00 e o valor de **Serviços** de R$ 0,40. O **Total** da mesa passa a **R$ 4,40**.
 
 ### 7. Localize a comanda da mesa
 
