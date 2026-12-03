@@ -21,6 +21,8 @@ pagina_url: https://os.atendi.com.br/sobre-o-atendi-os
 
 O Atendi OS é o aplicativo que a equipe usa no computador da loja para reunir pedidos, acompanhar o preparo e registrar pagamentos. Um pedido lançado pelo atendente no ponto de venda (PDV) chega à mesma central que um pedido feito pelo cliente na Loja Online ou pelo QR Code da mesa.
 
+![Fluxo da operação no Atendi OS. Os canais de entrada recebem a venda, a gestão de pedidos acompanha a comanda e a Gestão + IA reúne os resultados.](https://atendi.com.br/atendios/sobre-o-atendi-os/imagens/fluxo-da-operacao.webp)
+
 ## Da mesa ao fechamento da conta
 
 Imagine que uma cliente peça um suco de laranja pelo QR Code da mesa. Na tela **Pedidos em andamento**, a equipe identifica a mesa e o item solicitado. Quem prepara o suco vê o sabor escolhido e atualiza o pedido quando ele fica pronto. O atendente sabe então a qual mesa levar a bebida.
