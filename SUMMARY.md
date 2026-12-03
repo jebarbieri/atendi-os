@@ -6,6 +6,7 @@
   * [Download e instalação](01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao.md)
   * [Primeira venda balcão](01-primeiros-passos/primeira-venda/atendi-os-primeira-venda.md)
   * [Primeira venda mesa](01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa.md)
+  * [Primeira venda entrega](01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md)
   * [FAQ de Produto](01-primeiros-passos/faq-produto/faq-produto-atendi-os.md)
 * [02. Canais de Entrada](02-canais-de-entrada/canais-de-entrada-visao-geral.md)
   * [PDV](02-canais-de-entrada/pdv/pdv-visao-geral.md)
