@@ -16,7 +16,7 @@ palavras_chave:
   - primeiros passos
   - conhecer o Atendi OS
   - documentação do produto
-atualizado_em: 2026-12-02
+atualizado_em: 2026-12-03
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao
 ---
 # Primeiros Passos
@@ -25,5 +25,5 @@ Se você está conhecendo o Atendi OS, comece pelo caminho de um pedido. Depois,
 
 - Entenda como uma venda conecta o atendimento, a equipe da loja e a gestão. [Sobre o Atendi](https://os.atendi.com.br/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral)
 - Instale o Atendi OS e simule a chegada de pedidos na loja de demonstração. [Download e instalação](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao)
-- Registre uma venda de balcão no PDV e encontre o pedido em **Pedidos Finalizados** após fechar a conta. [Primeira venda](https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda)
+- Registre uma venda de balcão no PDV e encontre o pedido em **Pedidos Finalizados** após fechar a conta. [Primeira venda balcão](https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda)
 - Tire dúvidas sobre o PDV, os módulos e como começar por etapas. [FAQ de produto](https://os.atendi.com.br/01-primeiros-passos/faq-produto/faq-produto-atendi-os)

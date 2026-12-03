@@ -4,7 +4,7 @@
 * [01. Primeiros Passos](01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
   * [Sobre o Atendi](01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral.md)
   * [Download e instalação](01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao.md)
-  * [Primeira venda](01-primeiros-passos/primeira-venda/atendi-os-primeira-venda.md)
+  * [Primeira venda balcão](01-primeiros-passos/primeira-venda/atendi-os-primeira-venda.md)
   * [FAQ de Produto](01-primeiros-passos/faq-produto/faq-produto-atendi-os.md)
 * [02. Canais de Entrada](02-canais-de-entrada/canais-de-entrada-visao-geral.md)
   * [PDV](02-canais-de-entrada/pdv/pdv-visao-geral.md)

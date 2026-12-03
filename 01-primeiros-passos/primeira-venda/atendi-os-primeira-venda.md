@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda
-titulo: Primeira venda
-title: Primeira venda
+titulo: Primeira venda balcão
+title: Primeira venda balcão
 descricao: Registre uma venda de balcão pelo PDV no navegador, feche a conta e confira o pedido em Pedidos Finalizados.
 description: Registre uma venda de balcão pelo PDV no navegador, feche a conta e confira o pedido em Pedidos Finalizados.
 tipo: tutorial
@@ -17,20 +17,20 @@ palavras_chave:
   - vender no balcão pelo navegador
   - adicionar produto ao carrinho do PDV
   - encontrar pedido de balcão
-atualizado_em: 2026-12-02
+atualizado_em: 2026-12-03
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda
 ---
-# Primeira venda
+# Primeira venda balcão
 
-Depois de instalar o Atendi OS, experimente atender um cliente no balcão. Neste exemplo, você vai vender um pão de queijo por 4 reais pelo Ponto de Venda (PDV) no navegador e conferir onde a venda aparece depois de fechar a conta.
+Em todos os canais do Atendi OS, o pedido começa do mesmo jeito. Você escolhe os produtos e adiciona os itens ao carrinho. O que muda de um canal para outro é a forma de finalizar o pedido.
 
-## Antes de começar
-
-Com a loja de demonstração preparada, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**.
+No balcão, você usa o Ponto de Venda (PDV) para enviar o pedido e fechar a conta. Neste tutorial, você vai vender um pão de queijo por 4 reais na loja de demonstração.
 
 ## Passo a passo
 
 ### 1. Entre no PDV
+
+Com a loja de demonstração preparada, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**.
 
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp" alt="Tela Acesso ao PDV com o usuário de teste Benedito, o campo de senha e o botão Entrar" width="380" />
@@ -82,17 +82,12 @@ Em **Como vai pagar o pedido?**, confira a forma de pagamento. Na tela de exempl
 
 Anote o número ao lado de **Pedido**. No exemplo, é **2003**. Se o campo **Como vai pagar o pedido?** estiver vazio, selecione a forma de pagamento. Confira o **Valor a pagar**, o **Desconto** e o número de **Parcelas**. Neste exemplo, o cliente paga 4 reais em uma parcela, sem desconto. Clique em **Fechar conta**.
 
-### 8. Confira o pedido em Pedidos Finalizados
+### 8. Localize o pedido no Atendi OS
 
 ![Janela do Atendi OS em Pedidos em andamento, com a comanda de balcão 2003 na faixa inferior e o pão de queijo na lista](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/08-pedidos-em-andamento.webp)
 
-A imagem mostra a situação antes do fechamento. A comanda **2003** ainda aparece em **Pedidos em andamento**, com o status **aguardando produção** e a indicação **Pago: não**. Depois de fechar a conta no PDV, volte à janela do Atendi OS e clique em **Pedidos Finalizados**, na parte superior. Procure pelo número do seu pedido.
+A captura mostra a comanda **2003** antes do fechamento, em **Pedidos em andamento**. Depois de fechar a conta, volte ao Atendi OS e abra **Pedidos Finalizados**, na parte superior da mesma janela.
 
 ## Resultado esperado
 
-Ao fechar a conta, o Atendi OS move o pedido para **Pedidos Finalizados** e registra a venda no **caixa do operador que fechou a conta**.
-
-## Conteúdos relacionados
-
-- [Download e instalação](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao)
-- [Central de pedidos](https://os.atendi.com.br/03-gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral)
+Em **Pedidos Finalizados**, localize o número que você anotou no PDV. Encontrar a mesma comanda nessa lista confirma o fechamento do pedido. Para conferir o registro da venda, consulte o caixa do operador que fechou a conta. No exemplo, o valor da venda é de 4 reais.
