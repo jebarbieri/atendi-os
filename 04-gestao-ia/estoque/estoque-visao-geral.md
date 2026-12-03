@@ -34,7 +34,6 @@ A base atual posiciona estoque como parte da camada gerencial do produto, mas ai
 
 ## Conteudos relacionados
 
-- [Produtos e categorias](../../07-configuracao/produtos-e-categorias/produtos-categorias-configurar.md)
 - [Relatorios](../relatorios/relatorios-visao-geral.md)
 
 ## Pendencias de validacao

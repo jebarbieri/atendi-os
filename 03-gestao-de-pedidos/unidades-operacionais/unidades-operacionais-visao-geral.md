@@ -44,4 +44,3 @@ Cada pedido pode ser enviado automaticamente para uma ou mais unidades operacion
 ## Conteudos relacionados
 
 - [Central de pedidos](../central-de-pedidos/central-pedidos-visao-geral.md)
-- [Areas de producao](../../07-configuracao/areas-de-producao/areas-producao-configurar.md)

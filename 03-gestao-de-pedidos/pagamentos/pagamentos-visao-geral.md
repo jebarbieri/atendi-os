@@ -38,7 +38,6 @@ A base atual descreve pagamentos como parte do fluxo que padroniza o recebimento
 
 ## Conteudos relacionados
 
-- [Formas de pagamento](../../07-configuracao/formas-de-pagamento/formas-pagamento-configurar.md)
 - [Central de pedidos](../central-de-pedidos/central-pedidos-visao-geral.md)
 
 ## Pendencias de validacao

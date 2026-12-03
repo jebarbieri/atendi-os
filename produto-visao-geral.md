@@ -17,7 +17,7 @@ palavras_chave:
   - base de conhecimento
   - onde encontrar a documentacao
   - estrutura do atendi os
-atualizado_em: 2026-12-02
+atualizado_em: 2026-12-03
 ---
 # Base de conhecimento do produto Atendi OS
 
@@ -31,16 +31,12 @@ Ela organiza o conhecimento que precisa funcionar para leitura humana, atendimen
 
 ## Como a documentacao esta organizada
 
-A estrutura principal foi mantida em oito frentes:
+A documentação está organizada em quatro seções.
 
 - 01. Primeiros Passos
 - 02. Canais de Entrada
 - 03. Gestao de Pedidos
 - 04. Gestao + IA
-- 05. Onboarding
-- 06. Suporte
-- 07. Configuracao
-- 08. Referencias
 
 ## Como navegar
 

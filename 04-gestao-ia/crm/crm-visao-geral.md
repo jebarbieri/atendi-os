@@ -34,7 +34,6 @@ A base atual ainda nao detalha fluxos de uso, mas posiciona CRM como recurso de 
 
 ## Conteudos relacionados
 
-- [Clientes](../../07-configuracao/clientes/clientes-configurar.md)
 - [IA](../ia/ia-visao-geral.md)
 
 ## Pendencias de validacao

@@ -102,7 +102,6 @@ Revise o tipo de documento, o periodo selecionado e a empresa informada na busca
 ## Conteudos relacionados
 
 - [Fiscal do Atendi OS](../fiscal-visao-geral.md)
-- [FAQ fiscal](../../../06-suporte/faq-fiscal/faq-fiscal-suporte.md)
 
 ## Video
 

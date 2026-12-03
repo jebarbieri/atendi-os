@@ -35,8 +35,6 @@ A base atual posiciona o fiscal como parte da camada de gestao + IA, sem detalha
 ## Conteudos relacionados
 
 - [Financeiro](../financeiro/financeiro-visao-geral.md)
-- [FAQ fiscal](../../06-suporte/faq-fiscal/faq-fiscal-suporte.md)
-- [Mensagens de erro](../../06-suporte/mensagens-de-erro/mensagens-erro-suporte.md)
 
 ## Pendencias de validacao
 

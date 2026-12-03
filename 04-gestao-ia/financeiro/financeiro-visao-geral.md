@@ -35,7 +35,6 @@ A documentacao atual posiciona o financeiro como camada de gestao integrada a op
 ## Conteudos relacionados
 
 - [Pagamentos](../../03-gestao-de-pedidos/pagamentos/pagamentos-visao-geral.md)
-- [FAQ financeiro](../../06-suporte/faq-financeiro/faq-financeiro-suporte.md)
 
 ## Pendencias de validacao
 
