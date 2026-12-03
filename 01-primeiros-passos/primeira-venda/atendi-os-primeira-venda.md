@@ -3,7 +3,6 @@ id: produto.atendi-os.primeira-venda
 titulo: Primeira venda balcão
 title: Primeira venda balcão
 descricao: Envie um pedido de balcão pelo PDV no navegador e confira a comanda em Pedidos em andamento.
-description: Envie um pedido de balcão pelo PDV no navegador e confira a comanda em Pedidos em andamento.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -20,7 +19,6 @@ palavras_chave:
 atualizado_em: 2026-12-03
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda
 ---
-# Primeira venda balcão
 
 Em todos os canais do Atendi OS, o pedido começa do mesmo jeito. Você escolhe os produtos e adiciona os itens ao carrinho. O que muda de um canal para outro é a forma de finalizar o pedido.
 
