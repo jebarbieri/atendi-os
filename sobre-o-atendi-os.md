@@ -23,11 +23,11 @@ O Atendi OS é o aplicativo que a equipe usa no computador da loja para reunir p
 
 ![Fluxo da operação no Atendi OS. Os canais de entrada recebem a venda, a gestão de pedidos acompanha a comanda e a Gestão + IA reúne os resultados.](https://os.atendi.com.br/sobre-o-atendi-os/imagens/fluxo-da-operacao.webp)
 
-## Da mesa ao fechamento da conta
+## Do pedido ao resultado do dia
 
-Imagine que uma cliente peça um suco de laranja pelo QR Code da mesa. Na tela **Pedidos em andamento**, a equipe identifica a mesa e o item solicitado. Quem prepara o suco vê o sabor escolhido e atualiza o pedido quando ele fica pronto. O atendente sabe então a qual mesa levar a bebida.
+Imagine que um cliente faça um pedido de R$ 50. Ele pode escolher um produto ou contratar um serviço, presencialmente ou pela internet. Em **Pedidos em andamento**, a equipe consulta o que o cliente solicitou e acompanha o atendimento até a conclusão.
 
-Se a cliente pedir um café depois, os dois pedidos ficam na mesma comanda. Na hora de receber, o caixa confere o consumo, registra o pagamento e fecha a conta. Com as vendas finalizadas, quem administra a loja pode consultar os relatórios para saber, por exemplo, quantos sucos foram vendidos naquele dia.
+Depois de conferir o pagamento e finalizar a venda, a equipe pode localizar esses R$ 50 no relatório de vendas do dia. Se as outras vendas finalizadas somaram R$ 450, o total vendido naquele dia foi de R$ 500.
 
 ## Experimente com uma venda de teste
 
