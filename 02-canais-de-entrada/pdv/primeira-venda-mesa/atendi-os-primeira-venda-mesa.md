@@ -21,7 +21,7 @@ pagina_url: https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-mes
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/videos/atendi-os-primeira-venda-mesa.mp4
 ---
 
-Nos canais de entrada do Atendi OS, a equipe ou o cliente escolhe os produtos e os adiciona ao carrinho. A forma de identificar e enviar o pedido varia conforme o canal e o atendimento.
+Em todos os canais de entrada o pedido começa do mesmo jeito. A equipe ou o cliente escolhe os produtos e os adiciona ao carrinho. A forma de identificar e enviar o pedido varia conforme o canal e o atendimento.
 
 Com a loja de demonstração preparada, use o Ponto de Venda (PDV) para lançar uma água mineral com gelo na mesa **4**. Depois do envio, você vai conferir o valor da conta e localizar a comanda em **Pedidos em andamento**.
 
