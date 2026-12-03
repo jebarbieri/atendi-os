@@ -20,91 +20,91 @@ pagina_url: https://os.atendi.com.br/comece-a-usar/comece-a-usar
 
 Agora que você experimentou o Atendi OS, prepare a operação para a sua empresa. Comece pela limpeza dos dados de demonstração e pelo cadastro das informações da loja. Depois, configure os recursos que fazem parte do seu atendimento.
 
-<Card title="Limpar dados de demonstração" horizontal>
+<Card title="Limpar dados de demonstração" icon="trash-can" horizontal>
 
 Prepare o ambiente para cadastrar as informações da sua empresa.
 
 </Card>
 
-<Card title="Dados da Empresa" horizontal>
+<Card title="Dados da Empresa" icon="building" horizontal>
 
 Informe os dados da empresa que usará o Atendi OS.
 
 </Card>
 
-<Card title="Cadastrar produtos e serviços" horizontal>
+<Card title="Cadastrar produtos e serviços" icon="box" horizontal>
 
 Organize o catálogo com os produtos e serviços oferecidos pela sua empresa.
 
 </Card>
 
-<Card title="Cadastrar usuários e equipe" horizontal>
+<Card title="Cadastrar usuários e equipe" icon="users" horizontal>
 
 Cadastre as pessoas da equipe e organize seus acessos.
 
 </Card>
 
-<Card title="Taxas de Serviços" horizontal>
+<Card title="Taxas de Serviços" icon="percent" horizontal>
 
 Configure as taxas de serviço aplicáveis à operação.
 
 </Card>
 
-<Card title="Impressoras e Conferência" horizontal>
+<Card title="Impressoras e Conferência" icon="print" horizontal>
 
 Prepare as impressoras e a conferência dos pedidos.
 
 </Card>
 
-<Card title="Horário de Funcionamento" horizontal>
+<Card title="Horário de Funcionamento" icon="clock" horizontal>
 
 Informe os horários em que a empresa atende.
 
 </Card>
 
-<Card title="Áreas de Produção" horizontal>
+<Card title="Áreas de Produção" icon="kitchen-set" horizontal>
 
 Organize as áreas responsáveis pelo preparo ou pela separação dos pedidos.
 
 </Card>
 
-<Card title="Taxa de Entrega" horizontal>
+<Card title="Taxa de Entrega" icon="truck" horizontal>
 
 Configure a cobrança de entrega para sua operação.
 
 </Card>
 
-<Card title="Formas de Pagamento" horizontal>
+<Card title="Formas de Pagamento" icon="credit-card" horizontal>
 
 Defina as formas de pagamento aceitas pela empresa.
 
 </Card>
 
-<Card title="Atributos de Produtos" horizontal>
+<Card title="Atributos de Produtos" icon="tags" horizontal>
 
 Organize os atributos usados para identificar os produtos.
 
 </Card>
 
-<Card title="Configurar Balança" horizontal>
+<Card title="Configurar Balança" icon="scale-balanced" horizontal>
 
 Prepare a balança usada na operação.
 
 </Card>
 
-<Card title="Configurações Gerais" horizontal>
+<Card title="Configurações Gerais" icon="gear" horizontal>
 
 Ajuste as opções gerais da operação.
 
 </Card>
 
-<Card title="Integração ERP" horizontal>
+<Card title="Integração ERP" icon="database" horizontal>
 
 Configure a integração com o sistema de gestão da empresa.
 
 </Card>
 
-<Card title="Integração Cielo" horizontal>
+<Card title="Integração Cielo" icon="plug" horizontal>
 
 Configure a integração de pagamentos Cielo.
 
