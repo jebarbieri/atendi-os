@@ -21,6 +21,8 @@ pagina_url: https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-ent
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-entrega/videos/atendi-os-primeira-venda-entrega.mp4
 ---
 
+Nos canais de entrada do Atendi OS, a equipe ou o cliente escolhe os produtos e os adiciona ao carrinho. A forma de identificar e enviar o pedido varia conforme o canal e o atendimento.
+
 Com a loja de demonstração preparada, abra o **Ponto de Venda** em **Canais de Entrada** e entre no PDV. Tenha em mãos o nome, o telefone e o endereço de entrega do cliente. Você vai registrar a venda de um carregador de celular e confirmar o pedido em **Pedidos em andamento**.
 
 ## Passo a passo

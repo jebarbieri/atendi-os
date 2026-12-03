@@ -20,7 +20,7 @@ atualizado_em: 2026-12-03
 pagina_url: https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda
 ---
 
-Em todos os canais do Atendi OS, o pedido começa do mesmo jeito. Você escolhe os produtos e adiciona os itens ao carrinho. O que muda de um canal para outro é a forma de finalizar o pedido.
+Nos canais de entrada do Atendi OS, a equipe ou o cliente escolhe os produtos e os adiciona ao carrinho. A forma de identificar e enviar o pedido varia conforme o canal e o atendimento.
 
 Neste tutorial, você vai usar o Ponto de Venda (PDV) da loja de demonstração para enviar um pedido de balcão com um pão de queijo de 4 reais e conferir se a loja recebeu o pedido.
 
