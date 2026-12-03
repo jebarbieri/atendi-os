@@ -2,8 +2,8 @@
 id: produto.atendi-os.primeira-venda
 titulo: Primeira venda balcão
 title: Primeira venda balcão
-descricao: Registre uma venda de balcão pelo PDV no navegador, feche a conta e confira o pedido em Pedidos Finalizados.
-description: Registre uma venda de balcão pelo PDV no navegador, feche a conta e confira o pedido em Pedidos Finalizados.
+descricao: Envie um pedido de balcão pelo PDV no navegador e confira a comanda em Pedidos em andamento.
+description: Envie um pedido de balcão pelo PDV no navegador e confira a comanda em Pedidos em andamento.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -24,7 +24,7 @@ pagina_url: https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-o
 
 Em todos os canais do Atendi OS, o pedido começa do mesmo jeito. Você escolhe os produtos e adiciona os itens ao carrinho. O que muda de um canal para outro é a forma de finalizar o pedido.
 
-No balcão, você usa o Ponto de Venda (PDV) para enviar o pedido e fechar a conta. Neste tutorial, você vai vender um pão de queijo por 4 reais na loja de demonstração.
+Neste tutorial, você vai usar o Ponto de Venda (PDV) da loja de demonstração para enviar um pedido de balcão com um pão de queijo de 4 reais e conferir se a loja recebeu o pedido.
 
 ## Passo a passo
 
@@ -54,40 +54,30 @@ Clique uma vez no sinal **+** do produto. O aviso no centro mostra o item adicio
 
 ![Interface do PDV com o catálogo à esquerda e o painel Pedido Novo de balcão à direita, com um pão de queijo e o total de 4 reais](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/04-conferir-pedido.webp)
 
-Clique no carrinho para abrir o painel **Pedido Novo**. Confira a indicação **Balcão**, o produto, a quantidade e o **Total**. No exemplo, o total é de 4 reais por um pão de queijo. O campo **Pedido de mesa? Informe o número.** se aplica a pedidos de mesa. Para esta venda de balcão, siga até **Dados do Cliente**.
+Clique no carrinho para abrir o painel **Pedido Novo**. Confira a indicação **Balcão**, o produto, a quantidade e o **Total**. No exemplo, o total é de 4 reais por um pão de queijo. O campo **Pedido de mesa? Informe o número.** se aplica a pedidos de mesa. Para esta venda de balcão, role o painel até as opções de atendimento.
 
-### 5. Confira os dados do atendimento
+### 5. Envie o pedido
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/05-dados-e-retirada.webp" alt="Dados do Cliente e opções de retirada, entrega e consumo no painel do pedido de balcão" width="380" />
-</div>
+![Interface completa do PDV com as opções Levar o pedido e Consumir no local ampliadas e o botão Enviar pedido no rodapé do carrinho](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/05-enviar-pedido.webp)
 
-Role o painel até **Dados do Cliente**. Para fazer a venda de balcão como **consumidor não identificado**, deixe os campos do cliente em branco. Se quiser identificar o cliente, preencha os dados dele nessa seção.
+Com o produto no carrinho, basta informar como o cliente vai consumir a compra. Em **Você vai**, escolha **Levar o pedido** ou **Consumir no local**. A identificação do cliente é opcional. Se deixar **Dados do Cliente** em branco, o pedido fica registrado como **consumidor não identificado**.
 
-Para seguir o exemplo, mantenha **Retirar no local** e confira a mensagem **Você vai retirar no local**. Em **Você vai**, escolha **Levar o pedido** se o cliente for levar a compra ou **Consumir no local** se for comer na loja.
+Clique em **Enviar pedido** no rodapé do carrinho.
 
-### 6. Envie o pedido
-
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/06-enviar-pedido.webp" alt="Campo Como vai pagar o pedido? com Crédito Elo e botão Enviar pedido" width="380" />
-</div>
-
-Em **Como vai pagar o pedido?**, confira a forma de pagamento. Na tela de exemplo aparece **Entrega | Crédito Elo**. Use a lupa ao lado do campo para escolher a forma usada na venda. Clique em **Enviar pedido**. No alto do painel, **Pedido Novo** passa a exibir o número do pedido.
-
-### 7. Feche a conta
+### 6. Confira o número do pedido
 
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/07-fechar-conta.webp" alt="Pedido 2003 com campo de forma de pagamento, valor a pagar de 4,00, uma parcela e botão Fechar conta" width="380" />
 </div>
 
-Anote o número ao lado de **Pedido**. No exemplo, é **2003**. Se o campo **Como vai pagar o pedido?** estiver vazio, selecione a forma de pagamento. Confira o **Valor a pagar**, o **Desconto** e o número de **Parcelas**. Neste exemplo, o cliente paga 4 reais em uma parcela, sem desconto. Clique em **Fechar conta**.
+Depois do envio, o PDV substitui **Pedido Novo** pelo número da comanda. No exemplo, aparece **Pedido 2003**. Anote esse número para localizar o pedido na fila. Todas as informações do pedido já ficam disponíveis para o fechamento da conta, que será explicado em outro tutorial.
 
-### 8. Localize o pedido no Atendi OS
+### 7. Localize o pedido em andamento
 
 ![Janela do Atendi OS em Pedidos em andamento, com a comanda de balcão 2003 na faixa inferior e o pão de queijo na lista](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/08-pedidos-em-andamento.webp)
 
-A captura mostra a comanda **2003** antes do fechamento, em **Pedidos em andamento**. Depois de fechar a conta, volte ao Atendi OS e abra **Pedidos Finalizados**, na parte superior da mesma janela.
+Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior, selecione o número que você anotou. Na coluna **Conta**, confira o número da comanda e, em **Produto**, o item enviado.
 
 ## Resultado esperado
 
-Em **Pedidos Finalizados**, localize o número que você anotou no PDV. Encontrar a mesma comanda nessa lista confirma o fechamento do pedido. Para conferir o registro da venda, consulte o caixa do operador que fechou a conta. No exemplo, o valor da venda é de 4 reais.
+A presença da mesma comanda e do mesmo produto em **Pedidos em andamento** confirma que a loja recebeu o pedido. No exemplo, a comanda de balcão **2003** mostra um pão de queijo por **4 reais**, com o status **aguardando produção**.
