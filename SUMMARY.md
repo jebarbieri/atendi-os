@@ -1,8 +1,6 @@
 # Summary
 
-* [Produto](produto-visao-geral.md)
-  * [Sobre o Atendi](01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral.md)
-  * [FAQ de Produto](01-primeiros-passos/faq-produto/faq-produto-atendi-os.md)
+* [Sobre o Atendi OS](sobre-o-atendi-os.md)
 * [01. Primeiros Passos](01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao.md)
   * [Instale o Atendi e experimente](01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao.md)
   * [Faça sua primeira venda](01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda.md)

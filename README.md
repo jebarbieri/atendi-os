@@ -8,6 +8,6 @@ Centralizar a documentacao oficial do produto em um repositorio proprio, separad
 
 ## Como navegar
 
-- `produto-visao-geral.md`: entrada principal da base
+- `sobre-o-atendi-os.md`: entrada principal da base
 - `SUMMARY.md`: navegacao completa da documentacao
 - `.gitbook.yaml`: configuracao pronta para publicacao no GitBook

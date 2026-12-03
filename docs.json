@@ -15,7 +15,7 @@
     },
     {
       "source": "/01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja",
-      "destination": "/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral"
+      "destination": "/sobre-o-atendi-os"
     },
     {
       "source": "/01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao",
@@ -23,7 +23,7 @@
     },
     {
       "source": "/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral",
-      "destination": "/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral"
+      "destination": "/sobre-o-atendi-os"
     },
     {
       "source": "/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao",
@@ -31,7 +31,7 @@
     },
     {
       "source": "/01-visao-geral/faq-produto/faq-produto-atendi-os",
-      "destination": "/01-primeiros-passos/faq-produto/faq-produto-atendi-os"
+      "destination": "/sobre-o-atendi-os"
     },
     {
       "source": "/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda",
@@ -44,6 +44,18 @@
     {
       "source": "/01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega",
       "destination": "/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
+    },
+    {
+      "source": "/produto-visao-geral",
+      "destination": "/sobre-o-atendi-os"
+    },
+    {
+      "source": "/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral",
+      "destination": "/sobre-o-atendi-os"
+    },
+    {
+      "source": "/01-primeiros-passos/faq-produto/faq-produto-atendi-os",
+      "destination": "/sobre-o-atendi-os"
     }
   ],
   "navigation": {
@@ -51,9 +63,7 @@
       {
         "group": "Produto",
         "pages": [
-          "produto-visao-geral",
-          "01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral",
-          "01-primeiros-passos/faq-produto/faq-produto-atendi-os"
+          "sobre-o-atendi-os"
         ]
       },
       {

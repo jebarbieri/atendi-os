@@ -1,16 +1,19 @@
 root: ./
 
 structure:
-  readme: produto-visao-geral.md
+  readme: sobre-o-atendi-os.md
   summary: SUMMARY.md
 
 redirects:
   01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais: 01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao.md
-  01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja: 01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral.md
+  01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja: sobre-o-atendi-os.md
   01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao: 01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao.md
-  01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral: 01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral.md
+  01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral: sobre-o-atendi-os.md
   01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao: 01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao.md
-  01-visao-geral/faq-produto/faq-produto-atendi-os: 01-primeiros-passos/faq-produto/faq-produto-atendi-os.md
+  01-visao-geral/faq-produto/faq-produto-atendi-os: sobre-o-atendi-os.md
   01-primeiros-passos/primeira-venda/atendi-os-primeira-venda: 02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda.md
   01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa: 02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa.md
   01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega: 02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md
+  produto-visao-geral: sobre-o-atendi-os.md
+  01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral: sobre-o-atendi-os.md
+  01-primeiros-passos/faq-produto/faq-produto-atendi-os: sobre-o-atendi-os.md
