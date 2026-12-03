@@ -16,33 +16,29 @@ palavras_chave:
   - canais de entrada
   - por onde o pedido entra
   - origens do pedido
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-03
 ---
-# Canais de entrada do Atendi OS
 
-## O que sao
+Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode registrar a venda durante o atendimento, ou o cliente pode fazer o pedido por conta própria.
 
-Os canais de entrada sao os pontos em que o cliente inicia um pedido dentro da operacao.
+## Canais da Equipe
 
-## Para que servem
-
-Eles capturam a intencao de compra e encaminham o pedido para a Central de Pedidos.
-
-## Solucoes documentadas nesta secao
-
-- PDV
+- **Ponto de Venda (PDV)**
   - [Venda no balcão](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda)
   - [Venda na mesa](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
   - [Venda para entrega](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
-- [Loja online](./loja-online/loja-online-visao-geral.md)
-- [WhatsApp](./whatsapp/whatsapp-visao-geral.md)
-- [QR Code mesa](./qr-code-mesa/qr-code-mesa-visao-geral.md)
-- [QR Code balcao](./qr-code-balcao/qr-code-balcao-visao-geral.md)
-- [Totem](./totem/totem-visao-geral.md)
-- [Self checkout](./self-checkout/self-checkout-visao-geral.md)
-- [iFood](./ifood/ifood-visao-geral.md)
-- [Displays de vendas](./displays-de-vendas/displays-vendas-visao-geral.md)
+- [Atendi Mobile](https://os.atendi.com.br/02-canais-de-entrada/atendi-mobile/atendi-mobile)
 
-## Como se conecta a operacao
+## Canais do Cliente
 
-Independentemente da origem, a documentacao atual indica que os pedidos seguem para a camada de gestao de pedidos.
+- [Loja Online](https://os.atendi.com.br/02-canais-de-entrada/loja-online/loja-online-visao-geral)
+- [QR Code Mesa](https://os.atendi.com.br/02-canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral)
+- [QR Code Balcão](https://os.atendi.com.br/02-canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral)
+- [Totem](https://os.atendi.com.br/02-canais-de-entrada/totem/totem-visao-geral)
+- [Self Checkout](https://os.atendi.com.br/02-canais-de-entrada/self-checkout/self-checkout-visao-geral)
+
+## Conteúdos relacionados
+
+- [WhatsApp](https://os.atendi.com.br/02-canais-de-entrada/whatsapp/whatsapp-visao-geral)
+- [iFood](https://os.atendi.com.br/02-canais-de-entrada/ifood/ifood-visao-geral)
+- [Displays de Vendas](https://os.atendi.com.br/02-canais-de-entrada/displays-de-vendas/displays-vendas-visao-geral)

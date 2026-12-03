@@ -81,21 +81,59 @@
         "root": "02-canais-de-entrada/canais-de-entrada-visao-geral",
         "pages": [
           {
-            "group": "PDV",
+            "group": "Canais da Equipe",
             "pages": [
-              "02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda",
-              "02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
-              "02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
+              {
+                "group": "Ponto de Venda",
+                "pages": [
+                  "02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda",
+                  "02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
+                  "02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
+                ]
+              },
+              "02-canais-de-entrada/atendi-mobile/atendi-mobile"
             ]
           },
-          "02-canais-de-entrada/loja-online/loja-online-visao-geral",
-          "02-canais-de-entrada/whatsapp/whatsapp-visao-geral",
-          "02-canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral",
-          "02-canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral",
-          "02-canais-de-entrada/totem/totem-visao-geral",
-          "02-canais-de-entrada/self-checkout/self-checkout-visao-geral",
-          "02-canais-de-entrada/ifood/ifood-visao-geral",
-          "02-canais-de-entrada/displays-de-vendas/displays-vendas-visao-geral"
+          {
+            "group": "Canais do Cliente",
+            "pages": [
+              {
+                "group": "Loja Online",
+                "root": "02-canais-de-entrada/loja-online/loja-online-visao-geral",
+                "pages": [
+                  "02-canais-de-entrada/loja-online/primeiro-pedido/loja-online-primeiro-pedido"
+                ]
+              },
+              {
+                "group": "QR Code Mesa",
+                "root": "02-canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral",
+                "pages": [
+                  "02-canais-de-entrada/qr-code-mesa/primeiro-pedido/qr-code-mesa-primeiro-pedido"
+                ]
+              },
+              {
+                "group": "QR Code Balcão",
+                "root": "02-canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral",
+                "pages": [
+                  "02-canais-de-entrada/qr-code-balcao/primeiro-pedido/qr-code-balcao-primeiro-pedido"
+                ]
+              },
+              {
+                "group": "Totem",
+                "root": "02-canais-de-entrada/totem/totem-visao-geral",
+                "pages": [
+                  "02-canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido"
+                ]
+              },
+              {
+                "group": "Self Checkout",
+                "root": "02-canais-de-entrada/self-checkout/self-checkout-visao-geral",
+                "pages": [
+                  "02-canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
