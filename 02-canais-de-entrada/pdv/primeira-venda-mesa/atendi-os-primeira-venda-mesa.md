@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda-mesa
-titulo: Primeira venda mesa
-title: Primeira venda mesa
+titulo: Venda mesa
+title: Venda mesa
 descricao: Registre um pedido de mesa no PDV e confira os itens e o valor atualizado da comanda.
 tipo: tutorial
 solucao: pdv

@@ -9,9 +9,9 @@
 * [02. Canais de Entrada](02-canais-de-entrada/canais-de-entrada-visao-geral.md)
   * Canais da Equipe
     * Ponto de Venda
-      * [Primeira venda balcão](02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda.md)
-      * [Primeira venda mesa](02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa.md)
-      * [Primeira venda entrega](02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md)
+      * [Venda balcão](02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda.md)
+      * [Venda mesa](02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa.md)
+      * [Venda entrega](02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md)
     * [Atendi Mobile](02-canais-de-entrada/atendi-mobile/atendi-mobile.md)
   * Canais do Cliente
     * [Loja Online](02-canais-de-entrada/loja-online/loja-online-visao-geral.md)

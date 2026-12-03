@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda
-titulo: Primeira venda balcão
-title: Primeira venda balcão
+titulo: Venda balcão
+title: Venda balcão
 descricao: Envie um pedido de balcão pelo PDV no navegador e confira a comanda em Pedidos em andamento.
 tipo: tutorial
 solucao: pdv

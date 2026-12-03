@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda-entrega
-titulo: Primeira venda entrega
-title: Primeira venda entrega
+titulo: Venda entrega
+title: Venda entrega
 descricao: Registre uma venda para entrega no PDV e confira o endereço, a forma de pagamento e o valor da comanda em Pedidos em andamento.
 tipo: tutorial
 solucao: pdv
