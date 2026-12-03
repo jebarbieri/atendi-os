@@ -25,10 +25,10 @@ O Atendi OS é o aplicativo que a equipe usa no computador da loja para reunir p
 
 ## Do pedido ao resultado do dia
 
-Imagine que um cliente faça um pedido de R$ 50. Ele pode escolher um produto ou contratar um serviço, presencialmente ou pela internet. Em **Pedidos em andamento**, a equipe consulta o que o cliente solicitou e acompanha o atendimento até a conclusão.
+Imagine que um cliente faça um pedido de 50 reais. Ele pode escolher um produto ou contratar um serviço, presencialmente ou pela internet. Em **Pedidos em andamento**, a equipe consulta o que o cliente solicitou e acompanha o atendimento até a conclusão.
 
-Depois de conferir o pagamento e finalizar a venda, a equipe pode localizar esses R$ 50 no relatório de vendas do dia. Se as outras vendas finalizadas somaram R$ 450, o total vendido naquele dia foi de R$ 500.
+Quando a equipe confere o pagamento e finaliza o pedido, a venda aparece no relatório do dia. Se as vendas anteriores somavam 450 reais, essa venda de 50 reais leva o total do dia a 500 reais.
 
-## Experimente com uma venda de teste
+## Experimente o Atendi OS em menos de 3 minutos
 
 Instale o Atendi OS no Windows e abra uma loja de demonstração. Você pode testar uma venda de balcão, de mesa ou para entrega e acompanhar o pedido até a conferência do valor. [Instale o Atendi e experimente](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao).
