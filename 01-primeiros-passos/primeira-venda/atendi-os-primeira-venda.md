@@ -30,9 +30,7 @@ Neste tutorial, você vai usar o Ponto de Venda (PDV) da loja de demonstração 
 
 Com a loja de demonstração preparada, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**.
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp" alt="Tela Acesso ao PDV com o usuário de teste Benedito, o campo de senha e o botão Entrar" width="380" />
-</div>
+![Tela inteira de acesso ao PDV com o usuário de teste Benedito ampliado e o botão Entrar abaixo da senha](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp)
 
 Na tela **Acesso ao PDV** da loja de demonstração, use o usuário de teste **Benedito** no primeiro campo. No campo de senha, digite **a** (letra minúscula). Clique em **Entrar** para abrir o catálogo de produtos.
 
@@ -64,15 +62,13 @@ Clique em **Enviar pedido** no rodapé do carrinho.
 
 ### 6. Confira o número do pedido
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/07-fechar-conta.webp" alt="Pedido 2003 com campo de forma de pagamento, valor a pagar de 4,00, uma parcela e botão Fechar conta" width="380" />
-</div>
+![Tela inteira do PDV com o número 2003 ampliado a partir do cabeçalho do pedido de balcão](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/06-conferir-numero-do-pedido.webp)
 
 Depois do envio, o PDV substitui **Pedido Novo** pelo número da comanda. No exemplo, aparece **Pedido 2003**. Anote esse número para localizar o pedido na fila. Todas as informações do pedido já ficam disponíveis para o fechamento da conta, que será explicado em outro tutorial.
 
 ### 7. Localize o pedido em andamento
 
-![Janela do Atendi OS em Pedidos em andamento, com a comanda de balcão 2003 na faixa inferior e o pão de queijo na lista](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/08-pedidos-em-andamento.webp)
+![Tela de Pedidos em andamento com o pão de queijo na lista e detalhe ampliado da comanda 2003 e do status aguardando produção](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/07-localizar-pedido-em-andamento.webp)
 
 Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior, selecione o número que você anotou. Na coluna **Conta**, confira o número da comanda e, em **Produto**, o item enviado.
 
