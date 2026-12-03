@@ -17,7 +17,7 @@ palavras_chave:
   - escolher pagamento na entrega
   - confirmar pedido de delivery
 atualizado_em: 2026-12-03
-pagina_url: https://os.atendi.com.br/01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega
+pagina_url: https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-entrega/videos/atendi-os-primeira-venda-entrega.mp4
 ---
 

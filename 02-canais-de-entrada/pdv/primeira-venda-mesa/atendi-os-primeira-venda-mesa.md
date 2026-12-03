@@ -17,7 +17,7 @@ palavras_chave:
   - enviar pedido de garçom
   - conferir a comanda da mesa
 atualizado_em: 2026-12-03
-pagina_url: https://os.atendi.com.br/01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa
+pagina_url: https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/videos/atendi-os-primeira-venda-mesa.mp4
 ---
 

@@ -2,8 +2,8 @@
 id: produto.visao-geral.documentacao
 titulo: Primeiros Passos
 title: Primeiros Passos
-descricao: Conheça a plataforma, instale a demonstração e tire suas primeiras dúvidas sobre o Atendi OS.
-description: Conheça a plataforma, instale a demonstração e tire suas primeiras dúvidas sobre o Atendi OS.
+descricao: Instale a loja de demonstração e acompanhe uma venda de teste até a conferência do resultado do dia.
+description: Instale a loja de demonstração e acompanhe uma venda de teste até a conferência do resultado do dia.
 tipo: visao-geral
 solucao: visao-geral
 status: publicado
@@ -21,11 +21,9 @@ pagina_url: https://os.atendi.com.br/01-primeiros-passos/visao-geral-da-document
 ---
 # Primeiros Passos
 
-Se você está conhecendo o Atendi OS, comece pelo caminho de um pedido. Depois, experimente o sistema em uma loja de demonstração.
+Use a loja de demonstração para acompanhar uma venda de teste do início ao fim.
 
-- Entenda como uma venda conecta o atendimento, a equipe da loja e a gestão. [Sobre o Atendi](https://os.atendi.com.br/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral)
-- Instale o Atendi OS e simule a chegada de pedidos na loja de demonstração. [Download e instalação](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao)
-- Envie um pedido de balcão pelo PDV e confira a comanda em **Pedidos em andamento**. [Primeira venda balcão](https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda)
-- Informe o número da mesa no carrinho do PDV e acompanhe o pedido pela comanda. [Primeira venda mesa](https://os.atendi.com.br/01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
-- Registre uma venda para entrega no PDV e confirme a comanda com o valor do frete. [Primeira venda entrega](https://os.atendi.com.br/01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
-- Tire dúvidas sobre o PDV, os módulos e como começar por etapas. [FAQ de produto](https://os.atendi.com.br/01-primeiros-passos/faq-produto/faq-produto-atendi-os)
+1. [Instale o Atendi e experimente](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao)
+2. [Faça sua primeira venda](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda)
+3. [Acompanhe e finalize o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido)
+4. [Confira as vendas e o resultado do dia](https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia)

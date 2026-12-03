@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.download-e-instalacao
-titulo: Download e instalação
-title: Download e instalação
+titulo: Instale o Atendi e experimente
+title: Instale o Atendi e experimente
 descricao: Instale o Atendi OS para Windows e acompanhe três pedidos simulados para conhecer a plataforma.
 tipo: tutorial
 solucao: atendi-os
@@ -71,8 +71,8 @@ Abra **Canais de Entrada** para conhecer as opções da sua loja de demonstraç�
 
 Em **Canais da Equipe**, você encontra as opções de venda assistida, como o PDV. Em **Canais do Cliente**, ficam as opções de autoatendimento, como a Loja Online e o QR Code Mesa.
 
-**No próximo tutorial**, você vai usar o Ponto de Venda para registrar sua primeira venda no balcão. [Faça sua primeira venda no PDV](https://os.atendi.com.br/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda).
-
 ## Resultado esperado
 
 Para confirmar que a loja de demonstração está pronta, confira os três registros em **Pedidos em andamento**. Na coluna **Observações**, um pedido indica atendimento no balcão, outro indica compra na loja online e o terceiro indica autoatendimento. Os três registros confirmam que a loja recebeu os pedidos simulados de cada canal.
+
+Com a loja pronta, escolha como registrar seu pedido de teste em [Faça sua primeira venda](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda).

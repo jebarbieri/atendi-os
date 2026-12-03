@@ -30,7 +30,10 @@ Eles capturam a intencao de compra e encaminham o pedido para a Central de Pedid
 
 ## Solucoes documentadas nesta secao
 
-- [PDV](./pdv/pdv-visao-geral.md)
+- PDV
+  - [Venda no balcão](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda)
+  - [Venda na mesa](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
+  - [Venda para entrega](https://os.atendi.com.br/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
 - [Loja online](./loja-online/loja-online-visao-geral.md)
 - [WhatsApp](./whatsapp/whatsapp-visao-geral.md)
 - [QR Code mesa](./qr-code-mesa/qr-code-mesa-visao-geral.md)

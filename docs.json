@@ -32,6 +32,18 @@
     {
       "source": "/01-visao-geral/faq-produto/faq-produto-atendi-os",
       "destination": "/01-primeiros-passos/faq-produto/faq-produto-atendi-os"
+    },
+    {
+      "source": "/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda",
+      "destination": "/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda"
+    },
+    {
+      "source": "/01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
+      "destination": "/02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa"
+    },
+    {
+      "source": "/01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega",
+      "destination": "/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
     }
   ],
   "navigation": {
@@ -39,19 +51,19 @@
       {
         "group": "Produto",
         "pages": [
-          "produto-visao-geral"
+          "produto-visao-geral",
+          "01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral",
+          "01-primeiros-passos/faq-produto/faq-produto-atendi-os"
         ]
       },
       {
         "group": "01. Primeiros Passos",
         "root": "01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao",
         "pages": [
-          "01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral",
           "01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao",
-          "01-primeiros-passos/primeira-venda/atendi-os-primeira-venda",
-          "01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
-          "01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega",
-          "01-primeiros-passos/faq-produto/faq-produto-atendi-os"
+          "01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda",
+          "01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido",
+          "01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia"
         ]
       },
       {
@@ -60,10 +72,10 @@
         "pages": [
           {
             "group": "PDV",
-            "root": "02-canais-de-entrada/pdv/pdv-visao-geral",
             "pages": [
-              "02-canais-de-entrada/pdv/realizar-venda/pdv-realizar-venda",
-              "02-canais-de-entrada/pdv/cancelar-item/pdv-cancelar-item"
+              "02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda",
+              "02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
+              "02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
             ]
           },
           "02-canais-de-entrada/loja-online/loja-online-visao-geral",
