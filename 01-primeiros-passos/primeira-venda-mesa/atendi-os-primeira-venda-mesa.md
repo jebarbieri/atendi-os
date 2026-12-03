@@ -2,7 +2,7 @@
 id: produto.atendi-os.primeira-venda-mesa
 titulo: Primeira venda mesa
 title: Primeira venda mesa
-descricao: Registre um pedido de mesa no PDV e confira se os itens chegaram à comanda da mesa atendida.
+descricao: Registre um pedido de mesa no PDV e confira os itens e o valor atualizado da comanda.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -21,17 +21,15 @@ pagina_url: https://os.atendi.com.br/01-primeiros-passos/primeira-venda-mesa/ate
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/videos/atendi-os-primeira-venda-mesa.mp4
 ---
 
-No atendimento à mesa, informe o número da mesa no carrinho do Ponto de Venda (PDV) para registrar os itens na comanda correspondente. Com a loja de demonstração preparada, você vai lançar uma água mineral com gelo na mesa **4** e conferir se a loja recebeu o pedido.
+Com a loja de demonstração preparada, use o Ponto de Venda (PDV) para lançar uma água mineral com gelo na mesa **4**. Depois do envio, você vai conferir o valor da conta e localizar a comanda em **Pedidos em andamento**.
 
 ## Passo a passo
 
 ### 1. Entre no PDV
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/01-acesso-ao-pdv.webp" alt="Formulário Acesso ao PDV com o usuário de demonstração Benedito e o botão Entrar" width="380" />
-</div>
+![Tela Acesso ao PDV com o formulário de login da demonstração ao centro](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/01-acesso-ao-pdv.webp)
 
-No Atendi OS, abra **Canais de Entrada**, selecione **Ponto de Venda** em **Canais da Equipe** e clique em **Abrir**. Na tela **Acesso ao PDV** da demonstração, use o usuário **Benedito** e a senha **a** (letra minúscula). Clique em **Entrar** para ver o catálogo.
+No Atendi OS, abra **Canais de Entrada**. Em **Canais da Equipe**, selecione **Ponto de Venda** e clique em **Abrir**. Na tela **Acesso ao PDV**, use o usuário de demonstração **Benedito** e a senha **a** (letra minúscula). Clique em **Entrar** para ver o catálogo.
 
 ### 2. Escolha a água mineral
 
@@ -41,44 +39,38 @@ No catálogo, selecione **Bebidas**. Clique no sinal **+** do cartão **Água Mi
 
 ### 3. Adicione a água com gelo
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/03-adicionar-agua-com-gelo.webp" alt="Detalhe da água mineral com Gelo marcado, valor de 4 reais e botão Adicionar" width="420" />
-</div>
+![Catálogo com o painel da água mineral à direita e ampliação da opção Gelo marcada e do valor de 4 reais](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/03-adicionar-agua-com-gelo.webp)
 
-Marque **Gelo**. No exemplo, a água custa R$ 3,00 e o gelo acrescenta R$ 1,00. Confira o valor de **R$ 4,00** e clique em **Adicionar** no fim do painel. O contador do carrinho passa a mostrar **1**.
+No painel à direita, marque **Gelo**. A água custa 3 reais, e o gelo acrescenta 1 real. Confira se o valor passou para **4 reais** e clique em **Adicionar**, no fim do painel.
 
 ### 4. Abra o carrinho
 
 ![Catálogo de bebidas com o contador do carrinho indicando um item no canto inferior direito](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/04-abrir-carrinho.webp)
 
-Clique no ícone do carrinho, no canto inferior direito do catálogo. No painel do pedido, confira se aparece uma unidade de **Água Mineral 500ml** com **1 Gelo**.
+O contador do carrinho, no canto inferior direito do catálogo, mostra **1**. Clique no carrinho e confira se o pedido contém uma **Água Mineral 500ml** com **1 Gelo**.
 
 ### 5. Confira o valor do pedido, informe a mesa e envie
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/05-informar-numero-da-mesa.webp" alt="Pedido 4 com a indicação Mesa, total de 4 reais e botão de envio ao lado do teclado numérico" width="460" />
-</div>
+![PDV com o pedido da mesa 4 aberto à direita e ampliação do total, do teclado numérico e do botão de envio](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/05-informar-numero-da-mesa.webp)
 
-Confira o **Total** dos itens que você vai enviar. No exemplo, a água com gelo custa **R$ 4,00**.
+Confira o **Total** dos itens que você vai enviar. No exemplo, o valor é de **4 reais**.
 
-Em **Pedido de mesa? Informe o número.**, use o teclado numérico para informar a mesa atendida. Para a mesa **4**, pressione **4** e confira se o cabeçalho mostra **Pedido 4** e **Mesa**. Em seguida, clique em **Enviar pedido**, o botão com o ícone de avião de papel à direita do teclado.
+No teclado abaixo do total, informe o número da mesa. No exemplo, pressione **4**. Confira se o cabeçalho mostra **Pedido 4** e **Mesa**. Em seguida, clique em **Enviar pedido**, o botão com o ícone de avião de papel à direita do teclado.
 
 ### 6. Confira a conta atualizada da mesa
 
-<div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/06-conferir-conta-da-mesa.webp" alt="Resumo do Pedido 4 da mesa com subtotal de 4 reais, serviços de 40 centavos e total de 4 reais e 40 centavos" width="460" />
-</div>
+![PDV com a conta da mesa 4 aberta à direita e ampliação dos valores de Subtotal, Serviços e Total](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/06-conferir-conta-da-mesa.webp)
 
-Após o envio, o PDV atualiza a comanda da mesa. Os itens que você acabou de enviar aparecem junto com os de pedidos anteriores da mesma mesa, e o PDV recalcula os valores da conta.
+Após o envio, o PDV reúne na comanda todos os itens já enviados para a mesa, incluindo os deste pedido, e recalcula os valores da conta.
 
-No exemplo, a água com gelo é o primeiro item da mesa **4**. Confira o **Subtotal** de R$ 4,00 e o valor de **Serviços** de R$ 0,40. O **Total** da mesa passa a **R$ 4,40**.
+Na mesa **4**, a água com gelo é o primeiro item. O **Subtotal** é de 4 reais. Com os 40 centavos de **Serviços**, o **Total** passa a **4 reais e 40 centavos**.
 
 ### 7. Localize a comanda da mesa
 
-![Pedidos em andamento com a comanda 4 selecionada e uma água mineral com gelo aguardando produção](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/07-localizar-comanda.webp)
+![Pedidos em andamento com a mesa 4 selecionada na faixa inferior e ampliação das colunas Conta e Status](https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda-mesa/imagens/07-localizar-comanda.webp)
 
-Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior, selecione o número da mesa que você informou. Na linha do produto, confira o número em **Conta** e o adicional em **Ingredientes**.
+Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior, selecione a mesa **4** para ver os itens da comanda.
 
 ## Resultado esperado
 
-Na mesa **4**, a coluna **Conta** mostra **Comanda Garçom: 4**. Na mesma linha, **Produto** mostra uma **Água Mineral 500ml** e **Ingredientes** mostra **1 Gelo**. Essa combinação confirma que o pedido chegou à mesa correta. Na captura, o status do item é **aguardando produção**.
+A linha da **Água Mineral 500ml** mostra **1 Gelo** em **Ingredientes** e **Comanda Garçom: 4** em **Conta**. Esses dados confirmam que o pedido foi registrado na comanda da mesa 4. No exemplo, o item aparece com o status **aguardando produção**.
