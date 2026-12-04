@@ -27,4 +27,4 @@ Use a loja de demonstração para acompanhar uma venda de teste do início ao fi
 2. [Faça sua primeira venda](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda)
 3. [Acompanhe o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido)
 4. [Finalize o pedido](https://os.atendi.com.br/01-primeiros-passos/finalize-o-pedido/atendi-os-finalize-o-pedido)
-5. [Confira as vendas e o resultado do dia](https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia)
+5. [Fim da experiência](https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia)

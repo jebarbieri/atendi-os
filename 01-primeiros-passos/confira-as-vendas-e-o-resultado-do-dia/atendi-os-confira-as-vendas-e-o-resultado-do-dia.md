@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.confira-as-vendas-e-o-resultado-do-dia
-titulo: Confira as vendas e o resultado do dia
-title: Confira as vendas e o resultado do dia
+titulo: Fim da experiência
+title: Fim da experiência
 descricao: Confira o valor da venda de teste nas vendas do dia da loja de demonstração.
 description: Confira o valor da venda de teste nas vendas do dia da loja de demonstração.
 tipo: tutorial
@@ -12,7 +12,7 @@ publico:
 palavras_chave:
   - venda de teste
   - vendas do dia
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-04
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia
 ---
 

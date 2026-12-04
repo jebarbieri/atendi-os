@@ -6,7 +6,7 @@
   * [Faça sua primeira venda](01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda.md)
   * [Acompanhe o pedido](01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido.md)
   * [Finalize o pedido](01-primeiros-passos/finalize-o-pedido/atendi-os-finalize-o-pedido.md)
-  * [Confira as vendas e o resultado do dia](01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia.md)
+  * [Fim da experiência](01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia.md)
 * [Comece a usar](comece-a-usar/comece-a-usar.md)
 * [02. Canais de Entrada](02-canais-de-entrada/canais-de-entrada-visao-geral.md)
   * Canais da Equipe

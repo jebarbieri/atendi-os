@@ -2,7 +2,7 @@
 id: produto.atendi-os.finalize-o-pedido
 titulo: Finalize o pedido
 title: Finalize o pedido
-descricao: Feche a conta de teste no PDV e confira o número da comanda, a data de fechamento e o valor da venda em Pedidos Finalizados.
+descricao: Feche a conta de teste no PDV e confira como a venda entra no resultado do dia em Pedidos Finalizados.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -16,6 +16,7 @@ palavras_chave:
   - receber pagamento da comanda
   - finalizar pedido de balcão
   - localizar comanda em pedidos finalizados
+  - conferir o total de vendas do dia
 atualizado_em: 2026-12-04
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/finalize-o-pedido/atendi-os-finalize-o-pedido
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/finalize-o-pedido/videos/atendi-os-finalize-o-pedido.mp4
@@ -77,12 +78,20 @@ Abra **Pedidos em andamento** e confira a faixa de comandas na parte inferior da
 
 No alto da tela, clique em **Pedidos Finalizados**. Localize a linha pelo número em **Comanda**. Se houver várias vendas, use **Pesquisar conta**. Na linha **2002 - Balcão**, confira a **Data Fechamento**, em 4 de dezembro de 2026, e o **Valor Total** de **3 reais**.
 
+## Confira as vendas e o resultado do dia
+
+Em **Pedidos Finalizados**, cada linha representa uma conta fechada. Os gráficos abaixo da lista reúnem essas vendas em um resumo. Para ver o resultado de um dia, escolha a data do fechamento.
+
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/01-primeiros-passos/finalize-o-pedido/imagens/08-selecionar-data-de-fechamento.webp" alt="Calendários do filtro de faturamento com 4 de dezembro selecionado como data inicial e final" width="400" />
 </div>
 
 Para consultar apenas as contas fechadas no dia do teste, passe o cursor sobre o período de faturamento no canto inferior direito. Selecione a data de fechamento nos dois calendários, o inicial à esquerda e o final à direita. No exemplo, a comanda foi aberta no dia 2 e fechada no dia **4**, por isso os dois calendários mostram o dia **4** selecionado.
 
+Com o dia selecionado, o valor no canto inferior direito mostra o faturamento de todas as vendas finalizadas naquela data. Os gráficos detalham o consumo, os descontos, os serviços, a entrega e as formas de pagamento. O **Ticket Médio** indica o valor médio por conta fechada.
+
+Na demonstração, a **2002 - Balcão** é a única conta fechada no dia 4. Por isso, tanto o faturamento quanto o ticket médio são de **3 reais**. Se você fechar outra conta na mesma data, as duas vendas passam a compor o resumo do dia.
+
 ## Resultado esperado
 
-A comanda **2002 - Balcão** aparece em **Pedidos Finalizados** com a data de fechamento e o mesmo valor de **3 reais** conferido no PDV. Use o número e o valor da sua comanda na próxima etapa, [Confira as vendas e o resultado do dia](https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia).
+Você concluiu a experiência rápida do Atendi. Registrou uma venda, acompanhou o pedido, fechou a conta e conferiu como essa venda entrou no faturamento do dia. [Fim da experiência](https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia).
