@@ -39,9 +39,13 @@ No Atendi OS, abra **Pedidos em andamento**. Localize a comanda na coluna **Cont
 
 O painel fica no Atendi Web, que você acessa pelo Ponto de Venda (PDV) no navegador. Se o catálogo do PDV já estiver aberto, volte à aba dele e siga para **Gestão de pedidos**. Para entrar pela primeira vez, siga estes passos na loja de demonstração.
 
-1. No **Atendi OS**, abra **Canais de Entrada**. Em **Canais da Equipe**, selecione **Ponto de Venda** e clique em **Abrir**.
-2. No navegador, a tela **Acesso ao PDV** pede os dados de acesso. No primeiro campo, use o usuário de teste **Benedito**. No campo de senha, digite **a** (letra minúscula).
-3. Clique em **Entrar**. Quando o catálogo de produtos aparecer, você já está no PDV.
+No **Atendi OS**, abra **Canais de Entrada**. Em **Canais da Equipe**, selecione **Ponto de Venda** e clique em **Abrir**.
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/01-primeiros-passos/primeira-venda/imagens/01-acesso-ao-pdv.webp" alt="Tela Acesso ao PDV com o usuário de teste Benedito, o campo de senha e o botão Entrar" width="380" />
+</div>
+
+Na tela **Acesso ao PDV**, use o usuário de teste **Benedito** no primeiro campo. No campo de senha, digite **a** (letra minúscula). Clique em **Entrar** para abrir o catálogo de produtos.
 
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/01-primeiros-passos/acompanhe-e-finalize-o-pedido/imagens/02-abrir-gestao-de-pedidos.webp" alt="Menu lateral do navegador com o ícone Gestão de pedidos ao lado do cartão de balcão 2002" width="480" />
