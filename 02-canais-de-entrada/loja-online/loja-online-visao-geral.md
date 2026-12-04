@@ -1,9 +1,9 @@
 ---
 id: produto.loja-online.visao-geral
-titulo: Loja online do Atendi OS
-title: Loja online do Atendi OS
-descricao: Conheça a Loja Online, o percurso do pedido e sua conexão com a operação da loja.
-tipo: visao-geral
+titulo: Loja online
+title: Loja online
+descricao: Faça um pedido na Loja Online e acompanhe o atendimento até a saída para entrega.
+tipo: tutorial
 solucao: loja-online
 status: publicado
 publico:
@@ -12,57 +12,107 @@ publico:
   - equipe
   - ia
 palavras_chave:
-  - loja online
-  - pedidos pela internet
-  - catálogo online
-  - delivery e retirada
-  - acompanhar pedido online
+  - como fazer pedido na loja online
+  - como comprar pelo link da loja
+  - pedido para entrega ou retirada
+  - onde aparece o pedido da loja online
+  - acompanhar pedido pelo whatsapp
 atualizado_em: 2026-12-04
 pagina_url: https://os.atendi.com.br/02-canais-de-entrada/loja-online/loja-online-visao-geral
 video_url: https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/videos/loja-online-visao-geral.mp4
 ---
 
-Na Loja Online, o cliente acessa o catálogo pelo link divulgado pela empresa, escolhe produtos e envia um pedido para entrega ou retirada, conforme as opções oferecidas pela loja.
+Use o link divulgado pela loja para escolher os produtos, preparar o carrinho e enviar seu pedido. Tenha em mãos seu nome, telefone e, para entrega, o endereço. O exemplo mostra um pedido para entrega, desde a compra até o despacho. As etapas no Atendi OS e no painel de pedidos são para a equipe da loja.
 
-## O que é
+## Passo a passo
 
-A Loja Online é um canal de pedidos pela internet conectado à operação do Atendi OS. O cliente pode acessá-la pelo celular ou computador com internet. Cada empresa define os produtos e as opções disponíveis em seu canal.
+### 1. Abra o catálogo e adicione os produtos
 
-![Catálogo da Loja Online com categorias, busca e produtos](https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/01-catalogo-loja-online.webp)
+![Catálogo da Loja Online com o botão de adicionar no cartão do produto e o carrinho no canto inferior direito](https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/01-catalogo-loja-online.webp)
 
-No exemplo, o catálogo apresenta categorias, busca, produtos e um carrinho. O cliente pode navegar pelos itens e escolher o que deseja pedir.
+Abra o link em um navegador e confira o nome e a disponibilidade da loja. Escolha uma categoria ou use a busca para localizar o produto. Toque no **+** no canto superior esquerdo do cartão do produto. Se o item oferecer opções, confira a quantidade e complete as escolhas solicitadas.
 
-## Para que serve
+![Aviso de que uma unidade de álcool em gel foi adicionada a partir do catálogo](https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/02-adicionar-outro-produto.webp)
 
-A loja permite apresentar o catálogo e receber pedidos pela internet. Conforme as opções oferecidas, o cliente informa seus dados, escolhe entrega ou retirada e seleciona uma forma de pagamento. Para entrega, também informa o endereço e confere a taxa antes do envio.
+Repita para os demais produtos. No exemplo, o cliente adicionou um protetor solar e um álcool em gel. Quando terminar, toque no ícone de carrinho no canto inferior direito. Ele abre o painel **Pedido**.
 
-## Quando utilizar
+### 2. Confira o carrinho e informe seus dados
 
-Use a Loja Online quando a empresa disponibilizar seu link e estiver aceitando pedidos. O cliente pode consultar o catálogo e montar um pedido para receber ou retirar, de acordo com a disponibilidade informada pela loja.
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/03-conferir-carrinho.webp" alt="Painel Pedido com dois produtos, as quantidades, o subtotal e a seção Seus Dados" width="420" />
+</div>
 
-## Como funciona na operação
+Confira os produtos, as quantidades e o **Subtotal**. Em **Seus Dados**, informe o nome e o telefone solicitados pela loja. No exemplo, os dois itens somam **43 reais** antes da taxa de entrega.
 
-O cliente escolhe os produtos, confere o carrinho e envia o pedido. O envio pode anteceder o aceite da loja. No exemplo abaixo, o pedido foi enviado e aguarda confirmação; as etapas **Confirmado** e **Pronto** ainda não foram concluídas.
+### 3. Escolha a modalidade, o pagamento e envie o pedido
 
-![Pedido enviado na Loja Online, aguardando confirmação](https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/02-pedido-aguardando-confirmacao.webp)
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/04-entrega-pagamento-e-envio.webp" alt="Painel Pedido com os campos de entrega, o link Vou retirar, a forma de pagamento e o botão Enviar pedido" width="420" />
+</div>
 
-Os pedidos da Loja Online são encaminhados para a Central de Pedidos, onde a equipe acompanha o atendimento. Na tela de acompanhamento, o cliente pode consultar a situação informada pela loja. Em uma entrega, por exemplo, a mensagem pode indicar que o pedido está em preparo ou saiu para entrega.
+Em **Onde vamos entregar?**, informe o endereço e confira o local identificado. Inclua um complemento ou ponto de referência, se necessário. Para buscar na loja, selecione **Vou retirar** quando essa opção estiver disponível e confira o local indicado.
 
-## Principais recursos
+Em **Como vai pagar o pedido?**, use o botão com a lupa ao lado do campo para selecionar uma das formas de pagamento oferecidas. Confira a taxa de **Entrega** e o **Total** antes de tocar em **Enviar pedido**.
 
-- Consulta de categorias e produtos no catálogo.
-- Carrinho para conferir itens, quantidades e valores antes do envio.
-- Escolha de entrega ou retirada e de pagamento entre as opções disponíveis.
-- Acompanhamento da situação do pedido após o envio.
+### 4. Confira o envio na Loja Online
 
-A disponibilidade de produtos, modalidades e formas de pagamento depende da configuração da empresa.
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/05-pedido-aguardando-confirmacao.webp" alt="Pedido 4004 com a etapa Enviado marcada, a taxa de entrega e o total" width="420" />
+</div>
 
-## Tutoriais relacionados
+Anote o número que aparece no topo do painel. No exemplo, o pedido **4004** exibe a mensagem **Pedido enviado. Aguardando a confirmação.** A etapa **Enviado** indica que o pedido foi transmitido à loja. A etapa **Confirmado** será marcada quando a loja aceitar o pedido. Confira também o valor registrado. No exemplo, a taxa de entrega é de **7 reais** e o **Total** fica em **50 reais**.
 
-- [Pedido pela Loja Online](https://os.atendi.com.br/02-canais-de-entrada/loja-online/primeiro-pedido/loja-online-primeiro-pedido)
-- [Central de pedidos](https://os.atendi.com.br/03-gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral)
-- [Entregas](https://os.atendi.com.br/03-gestao-de-pedidos/entregas/entregas-visao-geral)
+### 5. Localize o pedido na operação da loja
 
-## Pendências de validação
+![Atendi OS em Pedidos em andamento com a comanda de e-commerce 4004 ampliada e o mesmo número no rodapé](https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/06-entrada-do-pedido-no-atendi-os.webp)
 
-- Confirmar a disponibilidade e o destino do vídeo de visão geral da Loja Online.
+Se você faz parte da equipe, abra **Pedidos em andamento** no Atendi OS. Procure o número na coluna **Conta** ou entre as comandas no rodapé. O pedido do exemplo aparece como **Comanda E-commerce: 4004**.
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/07-cartao-do-pedido-no-painel.webp" alt="Cartão de exemplo 4003 no painel Gestão de pedidos com o canal Loja Online, dois itens e o ícone do WhatsApp" width="520" />
+</div>
+
+No painel **Gestão de pedidos** do Atendi Web, use o número e a etiqueta **Loja Online** para reconhecer o cartão. Confira os itens e as quantidades. O cartão da imagem é de outro pedido de demonstração, o **4003**. Ele mostra onde a equipe consulta os itens e encontra as ações disponíveis.
+
+### 6. Acompanhe a confirmação e o preparo
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/08-enviado-no-whatsapp.webp" alt="Mensagem Pedido enviado no WhatsApp indicando que o pedido 4004 aguarda confirmação" width="520" />
+</div>
+
+Se a loja usar o WhatsApp para avisar sobre pedidos, confira o número na mensagem. No exemplo, **Pedido enviado** informa que a loja recebeu o envio e que o aceite ainda está pendente.
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/09-confirmado-no-whatsapp.webp" alt="Mensagem Pedido confirmado no WhatsApp informando o preparo do pedido 4004" width="460" />
+</div>
+
+Depois que a loja aceita o pedido, o aviso **Pedido confirmado** informa que ele está sendo preparado.
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/10-confirmado-na-loja-online.webp" alt="Acompanhamento na Loja Online com as etapas Enviado e Confirmado marcadas e a mensagem de preparo" width="460" />
+</div>
+
+Na Loja Online, abra **Acompanhar pedido** quando a opção aparecer. Localize o número e leia a mensagem mais recente. Neste ponto, a etapa **Confirmado** está marcada e o painel informa que o pedido está em preparo.
+
+### 7. Confira a saída para entrega
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/11-saiu-para-entrega-na-loja-online.webp" alt="Acompanhamento na Loja Online com a etapa Pronto marcada e a mensagem de saída para entrega" width="460" />
+</div>
+
+No fluxo de entrega, confira a mensagem **O pedido saiu para entrega.** no acompanhamento. Se você escolheu retirada, procure o aviso de que o pedido está pronto para buscar e siga a orientação da loja.
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/02-canais-de-entrada/loja-online/imagens/12-saiu-para-entrega-no-whatsapp.webp" alt="Mensagem Pedido pronto no WhatsApp com o aviso Saiu para entrega" width="380" />
+</div>
+
+Se a loja enviar o aviso pelo WhatsApp, confira o mesmo número e o texto **Saiu para entrega.** na mensagem.
+
+## Problemas comuns
+
+- **A loja informa que os pedidos estão bloqueados.** Confira se abriu o link correto e leia o aviso de disponibilidade. Se necessário, consulte a loja sobre o horário ou outro canal para fazer o pedido.
+- **O pedido foi enviado e ainda aguarda confirmação.** Consulte o acompanhamento. Se precisar de ajuda, informe à loja o número do pedido ou o horário aproximado do envio antes de enviar outro carrinho.
+
+## Resultado esperado
+
+O cliente consegue identificar o pedido pelo número e consultar se ele foi enviado, confirmado ou despachado. A equipe localiza a comanda correspondente em **Pedidos em andamento**. No exemplo, a comanda é a **4004** e o acompanhamento informa **O pedido saiu para entrega.**
