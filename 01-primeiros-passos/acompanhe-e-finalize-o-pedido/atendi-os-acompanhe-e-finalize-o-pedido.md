@@ -23,9 +23,9 @@ pagina_url: https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/acompanhe-e-finalize-o-pedido/videos/atendi-os-acompanhe-e-finalize-o-pedido.mp4
 ---
 
-Depois de [enviar seu primeiro pedido](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda), passe para o lado de quem atende. Você vai localizar o pedido que enviou, marcar os itens como prontos e ver o que muda para quem cuida da retirada.
+Você vai localizar a comanda no Atendi OS e abrir o painel da equipe no Atendi Web para acompanhar os itens até a retirada.
 
-Use sua comanda se o pedido está aberto para retirada. Se ele já foi concluído ou tem outro tipo de atendimento, acompanhe o pedido de balcão simulado na instalação. É ele que aparece nas imagens com o número **2002**.
+Para seguir as imagens, use o pedido de balcão simulado na instalação. No exemplo, a comanda é a **2002**. Se você criou um pedido em [Faça sua primeira venda](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda) e ele está aberto para retirada, use o número da sua comanda.
 
 ## Passo a passo
 
@@ -37,11 +37,17 @@ No Atendi OS, abra **Pedidos em andamento**. Localize a comanda na coluna **Cont
 
 ### 2. Abra o painel de produção
 
+O painel fica no Atendi Web, que você acessa pelo Ponto de Venda (PDV) no navegador. Se o catálogo do PDV já estiver aberto, volte à aba dele e siga para **Gestão de pedidos**. Para entrar pela primeira vez, siga estes passos na loja de demonstração.
+
+1. No **Atendi OS**, abra **Canais de Entrada**. Em **Canais da Equipe**, selecione **Ponto de Venda** e clique em **Abrir**.
+2. No navegador, a tela **Acesso ao PDV** pede os dados de acesso. No primeiro campo, use o usuário de teste **Benedito**. No campo de senha, digite **a** (letra minúscula).
+3. Clique em **Entrar**. Quando o catálogo de produtos aparecer, você já está no PDV.
+
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/01-primeiros-passos/acompanhe-e-finalize-o-pedido/imagens/02-abrir-gestao-de-pedidos.webp" alt="Menu lateral do navegador com o ícone Gestão de pedidos ao lado do cartão de balcão 2002" width="480" />
 </div>
 
-Abra o PDV no navegador. Se ele ainda estiver fechado, selecione **Canais de Entrada** no Atendi OS, escolha **Ponto de Venda** e clique em **Abrir**. No menu à esquerda do PDV, clique no ícone de recibo, **Gestão de pedidos**.
+No menu à esquerda do catálogo, clique em **Gestão de pedidos**, o ícone de recibo. O painel de produção abre com os cartões dos pedidos.
 
 ![Painel de produção com cartões de balcão, loja online e QR Code Mesa e o botão de tela cheia no canto inferior direito](https://atendi.com.br/atendios/01-primeiros-passos/acompanhe-e-finalize-o-pedido/imagens/03-ampliar-painel.webp)
 
