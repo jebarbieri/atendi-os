@@ -33,4 +33,4 @@ O Atendi OS é a plataforma que reúne balcão, Loja Online, WhatsApp e autoaten
 
 ## Experimente o Atendi OS em menos de 3 minutos
 
-Teste gratuitamente no Windows, sem criar conta nem informar cartão de crédito. Escolha seu segmento para abrir uma loja de demonstração com o catálogo pronto. Veja os pedidos de balcão, Loja Online e autoatendimento chegarem à mesma fila. Depois, faça seu próprio pedido e acompanhe a venda até o fechamento. [Instale o Atendi e experimente](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao).
+Teste gratuitamente no Windows, sem criar conta nem informar cartão de crédito. Escolha seu segmento para abrir uma loja de demonstração com o catálogo pronto. Veja os pedidos de balcão, Loja Online e autoatendimento chegarem à mesma fila. Depois, faça seu próprio pedido e acompanhe a venda até o fechamento. [Instale o Atendi e experimente](https://os.atendi.com.br/experimente-o-atendi/download-e-instalacao/atendi-os-download-e-instalacao).

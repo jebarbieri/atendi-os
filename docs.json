@@ -8,165 +8,120 @@
     "light": "#4C8DFF",
     "dark": "#1557B0"
   },
-  "redirects": [
-    {
-      "source": "/01-visao-geral/solucoes-oficiais-atendi-os/atendi-os-solucoes-oficiais",
-      "destination": "/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao"
-    },
-    {
-      "source": "/01-visao-geral/arquitetura-operacional-da-loja/arquitetura-operacional-loja",
-      "destination": "/sobre-o-atendi-os"
-    },
-    {
-      "source": "/01-visao-geral/visao-geral-da-documentacao/visao-geral-da-documentacao",
-      "destination": "/01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao"
-    },
-    {
-      "source": "/01-visao-geral/visao-do-atendi-os/atendi-os-visao-geral",
-      "destination": "/sobre-o-atendi-os"
-    },
-    {
-      "source": "/01-visao-geral/download-e-instalacao/atendi-os-download-e-instalacao",
-      "destination": "/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao"
-    },
-    {
-      "source": "/01-visao-geral/faq-produto/faq-produto-atendi-os",
-      "destination": "/sobre-o-atendi-os"
-    },
-    {
-      "source": "/01-primeiros-passos/primeira-venda/atendi-os-primeira-venda",
-      "destination": "/02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda"
-    },
-    {
-      "source": "/01-primeiros-passos/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
-      "destination": "/02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa"
-    },
-    {
-      "source": "/01-primeiros-passos/primeira-venda-entrega/atendi-os-primeira-venda-entrega",
-      "destination": "/02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
-    },
-    {
-      "source": "/produto-visao-geral",
-      "destination": "/sobre-o-atendi-os"
-    },
-    {
-      "source": "/01-primeiros-passos/visao-do-atendi-os/atendi-os-visao-geral",
-      "destination": "/sobre-o-atendi-os"
-    },
-    {
-      "source": "/01-primeiros-passos/faq-produto/faq-produto-atendi-os",
-      "destination": "/sobre-o-atendi-os"
-    }
-  ],
   "navigation": {
-    "groups": [
+    "languages": [
       {
-        "group": "Produto",
-        "pages": [
-          "sobre-o-atendi-os"
-        ]
-      },
-      {
-        "group": "Experimente o Atendi",
-        "root": "01-primeiros-passos/visao-geral-da-documentacao/visao-geral-da-documentacao",
-        "pages": [
-          "01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao",
-          "01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda",
-          "01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido",
-          "01-primeiros-passos/finalize-o-pedido/atendi-os-finalize-o-pedido",
-          "01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia"
-        ]
-      },
-      {
-        "group": "Comece a usar",
-        "pages": [
-          "comece-a-usar/comece-a-usar"
-        ]
-      },
-      {
-        "group": "02. Canais de Entrada",
-        "root": "02-canais-de-entrada/canais-de-entrada-visao-geral",
-        "pages": [
+        "language": "pt-BR",
+        "groups": [
           {
-            "group": "Canais da Equipe",
+            "group": "Produto",
             "pages": [
-              {
-                "group": "Ponto de Venda",
-                "pages": [
-                  "02-canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda",
-                  "02-canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
-                  "02-canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
-                ]
-              },
-              "02-canais-de-entrada/atendi-mobile/atendi-mobile"
+              "sobre-o-atendi-os"
             ]
           },
           {
-            "group": "Canais do Cliente",
+            "group": "Experimente o Atendi",
+            "root": "experimente-o-atendi/visao-geral-da-documentacao/visao-geral-da-documentacao",
+            "pages": [
+              "experimente-o-atendi/download-e-instalacao/atendi-os-download-e-instalacao",
+              "experimente-o-atendi/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda",
+              "experimente-o-atendi/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido",
+              "experimente-o-atendi/finalize-o-pedido/atendi-os-finalize-o-pedido",
+              "experimente-o-atendi/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia"
+            ]
+          },
+          {
+            "group": "Comece a usar",
+            "pages": [
+              "comece-a-usar/comece-a-usar"
+            ]
+          },
+          {
+            "group": "Canais de Entrada",
+            "root": "canais-de-entrada/canais-de-entrada-visao-geral",
             "pages": [
               {
-                "group": "Loja Online",
-                "root": "02-canais-de-entrada/loja-online/loja-online-visao-geral",
+                "group": "Canais da Equipe",
                 "pages": [
-                  "02-canais-de-entrada/loja-online/primeiro-pedido/loja-online-primeiro-pedido"
+                  {
+                    "group": "Ponto de Venda",
+                    "pages": [
+                      "canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda",
+                      "canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa",
+                      "canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
+                    ]
+                  },
+                  "canais-de-entrada/atendi-mobile/atendi-mobile"
                 ]
               },
               {
-                "group": "QR Code Mesa",
-                "root": "02-canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral",
+                "group": "Canais do Cliente",
                 "pages": [
-                  "02-canais-de-entrada/qr-code-mesa/primeiro-pedido/qr-code-mesa-primeiro-pedido"
-                ]
-              },
-              {
-                "group": "QR Code Balcão",
-                "root": "02-canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral",
-                "pages": [
-                  "02-canais-de-entrada/qr-code-balcao/primeiro-pedido/qr-code-balcao-primeiro-pedido"
-                ]
-              },
-              {
-                "group": "Totem",
-                "root": "02-canais-de-entrada/totem/totem-visao-geral",
-                "pages": [
-                  "02-canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido"
-                ]
-              },
-              {
-                "group": "Self Checkout",
-                "root": "02-canais-de-entrada/self-checkout/self-checkout-visao-geral",
-                "pages": [
-                  "02-canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido"
+                  {
+                    "group": "Loja Online",
+                    "root": "canais-de-entrada/loja-online/loja-online-visao-geral",
+                    "pages": [
+                      "canais-de-entrada/loja-online/primeiro-pedido/loja-online-primeiro-pedido"
+                    ]
+                  },
+                  {
+                    "group": "QR Code Mesa",
+                    "root": "canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral",
+                    "pages": [
+                      "canais-de-entrada/qr-code-mesa/primeiro-pedido/qr-code-mesa-primeiro-pedido"
+                    ]
+                  },
+                  {
+                    "group": "QR Code Balcão",
+                    "root": "canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral",
+                    "pages": [
+                      "canais-de-entrada/qr-code-balcao/primeiro-pedido/qr-code-balcao-primeiro-pedido"
+                    ]
+                  },
+                  {
+                    "group": "Totem",
+                    "root": "canais-de-entrada/totem/totem-visao-geral",
+                    "pages": [
+                      "canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido"
+                    ]
+                  },
+                  {
+                    "group": "Self Checkout",
+                    "root": "canais-de-entrada/self-checkout/self-checkout-visao-geral",
+                    "pages": [
+                      "canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido"
+                    ]
+                  }
                 ]
               }
             ]
+          },
+          {
+            "group": "Gestão de Pedidos",
+            "root": "gestao-de-pedidos/gestao-pedidos-visao-geral",
+            "pages": [
+              "gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral",
+              "gestao-de-pedidos/unidades-operacionais/unidades-operacionais-visao-geral",
+              "gestao-de-pedidos/pagamentos/pagamentos-visao-geral",
+              "gestao-de-pedidos/entregas/entregas-visao-geral",
+              "gestao-de-pedidos/displays-operacionais/displays-operacionais-visao-geral"
+            ]
+          },
+          {
+            "group": "Gestão + IA",
+            "root": "gestao-ia/gestao-ia-visao-geral",
+            "pages": [
+              "gestao-ia/fiscal/fiscal-visao-geral",
+              "gestao-ia/fiscal/baixar-xml-notas-fiscais/fiscal-baixar-xml-notas-fiscais",
+              "gestao-ia/estoque/estoque-visao-geral",
+              "gestao-ia/financeiro/financeiro-visao-geral",
+              "gestao-ia/crm/crm-visao-geral",
+              "gestao-ia/relatorios/relatorios-visao-geral",
+              "gestao-ia/dashboards/dashboards-visao-geral",
+              "gestao-ia/ia/ia-visao-geral",
+              "gestao-ia/automacoes/automacoes-visao-geral"
+            ]
           }
-        ]
-      },
-      {
-        "group": "03. Gestao de Pedidos",
-        "root": "03-gestao-de-pedidos/gestao-pedidos-visao-geral",
-        "pages": [
-          "03-gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral",
-          "03-gestao-de-pedidos/unidades-operacionais/unidades-operacionais-visao-geral",
-          "03-gestao-de-pedidos/pagamentos/pagamentos-visao-geral",
-          "03-gestao-de-pedidos/entregas/entregas-visao-geral",
-          "03-gestao-de-pedidos/displays-operacionais/displays-operacionais-visao-geral"
-        ]
-      },
-      {
-        "group": "04. Gestao + IA",
-        "root": "04-gestao-ia/gestao-ia-visao-geral",
-        "pages": [
-          "04-gestao-ia/fiscal/fiscal-visao-geral",
-          "04-gestao-ia/fiscal/baixar-xml-notas-fiscais/fiscal-baixar-xml-notas-fiscais",
-          "04-gestao-ia/estoque/estoque-visao-geral",
-          "04-gestao-ia/financeiro/financeiro-visao-geral",
-          "04-gestao-ia/crm/crm-visao-geral",
-          "04-gestao-ia/relatorios/relatorios-visao-geral",
-          "04-gestao-ia/dashboards/dashboards-visao-geral",
-          "04-gestao-ia/ia/ia-visao-geral",
-          "04-gestao-ia/automacoes/automacoes-visao-geral"
         ]
       }
     ]
