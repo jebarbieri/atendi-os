@@ -1,8 +1,8 @@
 ---
 id: produto.atendi-os.acompanhe-e-finalize-o-pedido
-titulo: Acompanhe e finalize o pedido
-title: Acompanhe e finalize o pedido
-descricao: Acompanhe o preparo da venda de teste, confira quando o pedido está pronto para retirada e feche a comanda no PDV.
+titulo: Acompanhe o pedido
+title: Acompanhe o pedido
+descricao: Acompanhe o preparo e a retirada do pedido de teste e consulte o movimento das vendas em tempo real.
 tipo: tutorial
 solucao: atendi-os
 status: rascunho
@@ -16,13 +16,14 @@ palavras_chave:
   - marcar pedido como pronto
   - conferir pedido para retirada
   - registrar entrega do pedido
-  - fechar a conta no PDV
+  - movimento de vendas em tempo real
+  - quais produtos estão vendendo hoje
 atualizado_em: 2026-12-04
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido
 video_url: https://atendi.com.br/atendios/01-primeiros-passos/acompanhe-e-finalize-o-pedido/videos/atendi-os-acompanhe-e-finalize-o-pedido.mp4
 ---
 
-Na etapa [Faça sua primeira venda](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda), você anotou o número da comanda ou da mesa. Com a loja de demonstração aberta, use esse número para acompanhar o preparo, registrar a entrega dos itens e fechar a conta no Ponto de Venda (PDV). As imagens acompanham o pedido de balcão **2002**, uma das simulações da instalação.
+Na etapa [Faça sua primeira venda](https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda), você anotou o número da comanda ou da mesa. Com a loja de demonstração aberta, use esse número para acompanhar o preparo e registrar a entrega dos itens. Depois, consulte o movimento das vendas da loja. As imagens acompanham o pedido de balcão **2002**, uma das simulações da instalação.
 
 Você pode fazer todo o teste pela tela. Depois de experimentar, acesse [Comece a usar](https://os.atendi.com.br/comece-a-usar/comece-a-usar). Em **Impressoras e Conferência**, você pode configurar a impressão dos pedidos se tiver uma impressora instalada no computador. Em **Áreas de Produção**, pode criar setores como cozinha, oficina ou montagem e definir para qual deles vai cada item de uma venda ou de um pedido.
 
@@ -80,12 +81,14 @@ Confira a mudança na aba **Pedidos para retirada**. O **#2002**, que estava à 
 
 Na retirada, confira o número do pedido e, quando disponível, o código apresentado pelo cliente. Depois de entregar os itens, volte a **Gestão de pedidos** e selecione **Entregue** no rodapé do cartão. Essa etapa registra a entrega do lote. O recebimento da venda é registrado na conta.
 
-### 8. Feche a conta de demonstração no PDV
+## Movimento de vendas
 
-Volte ao PDV com um operador que tenha permissão para fechar contas. Na lista de **Pedidos**, busque o número da comanda e abra a venda. Confira os itens, o total e os valores já pagos. Selecione a forma de pagamento do teste e confira se **Valor a pagar** corresponde ao saldo que falta para quitar a conta.
+![Movimento de Vendas com o gráfico por produto e os valores do carregador de celular e do protetor solar ampliados](https://atendi.com.br/atendios/01-primeiros-passos/acompanhe-e-finalize-o-pedido/imagens/movimento-de-vendas.webp)
 
-Clique em **Fechar conta**. Na janela **Como deseja concluir esta conta?**, selecione **Imprimir** para concluir a venda de demonstração. Aguarde a mensagem **Conta fechada**. Anote o número da comanda e o valor total da venda para a próxima etapa.
+No Atendi OS, clique em **Movimento de Vendas**, entre **Pedidos em andamento** e **Pedidos Finalizados**. Use essa tela durante o expediente para acompanhar as vendas em tempo real. No gráfico **Vendas de Produtos no Período**, cada barra mostra o valor vendido de um produto e sua participação no total. Na demonstração, o carregador de celular soma **35 reais**, ou **43,75%** dos **80 reais** exibidos.
+
+Para acompanhar uma promoção no dia, localize o produto no gráfico e compare o valor vendido até aquele momento com a meta que você esperava atingir até aquele horário. Essa comparação ajuda a decidir, por exemplo, se vale reforçar a divulgação da oferta ainda durante o expediente. Para avaliar várias semanas ou meses, use os relatórios do período.
 
 ## Resultado esperado
 
-No painel de retirada, você viu a comanda passar para **Pronto**. No PDV, a mensagem **Conta fechada** confirma o fechamento após o registro do pagamento. Use o número e o valor que anotou para localizar a venda em [Confira as vendas e o resultado do dia](https://os.atendi.com.br/01-primeiros-passos/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia).
+Você consegue identificar quando o pedido está pronto para retirada e conferir quais produtos estão vendendo durante o dia. Para registrar o pagamento e conferir a venda em **Pedidos Finalizados**, tenha em mãos o número da comanda e siga para [Finalize o pedido](https://os.atendi.com.br/01-primeiros-passos/finalize-o-pedido/atendi-os-finalize-o-pedido).

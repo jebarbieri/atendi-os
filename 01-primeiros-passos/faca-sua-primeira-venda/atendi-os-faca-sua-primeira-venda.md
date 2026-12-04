@@ -12,7 +12,7 @@ publico:
 palavras_chave:
   - venda de teste
   - canais de entrada
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-04
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda
 ---
 
@@ -70,4 +70,4 @@ Leia o código de barras dos produtos e finalize a compra no terminal.
 
 ## Depois do pedido
 
-Guarde a identificação exibida pelo canal, como o número do pedido ou da mesa. Use essa referência para conferir a venda na próxima etapa. [Acompanhe e finalize o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido).
+Guarde a identificação exibida pelo canal, como o número do pedido ou da mesa. Use essa referência para conferir a venda na próxima etapa. [Acompanhe o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido).
