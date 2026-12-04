@@ -2,8 +2,8 @@
 id: produto.atendi-os.faca-sua-primeira-venda
 titulo: Faça sua primeira venda
 title: Faça sua primeira venda
-descricao: Escolha um canal e envie um pedido de teste para a loja de demonstração.
-description: Escolha um canal e envie um pedido de teste para a loja de demonstração.
+descricao: Acompanhe um pedido da simulação ou experimente um canal de venda antes de continuar.
+description: Acompanhe um pedido da simulação ou experimente um canal de venda antes de continuar.
 tipo: visao-geral
 solucao: atendi-os
 status: publicado
@@ -16,9 +16,10 @@ atualizado_em: 2026-12-04
 pagina_url: https://os.atendi.com.br/01-primeiros-passos/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda
 ---
 
-Use a loja que você preparou em [Instale o Atendi e experimente](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao). Desta vez, escolha um item do catálogo e faça o pedido que sua equipe vai acompanhar.
+Sua loja já recebeu três pedidos de teste na etapa [Instale o Atendi e experimente](https://os.atendi.com.br/01-primeiros-passos/download-e-instalacao/atendi-os-download-e-instalacao). Escolha como quer continuar.
 
-Para seguir o exemplo de balcão até o fechamento da conta, comece pelo **Ponto de Venda (PDV)**. Você também pode escolher outro canal abaixo. Depois de testar, volte a esta página para acompanhar o pedido.
+- **Usar o pedido simulado.** Vá direto para [Acompanhe o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido) e siga com o pedido de balcão criado na simulação. Nas imagens, ele aparece como comanda **2002**.
+- **Fazer seu próprio pedido.** Escolha um dos canais abaixo. Depois do teste, volte à seção **Depois do pedido**, no fim desta página.
 
 ## Canais da Equipe
 
@@ -70,4 +71,4 @@ Passe o código de barras de um produto pelo leitor e conclua a compra no termin
 
 ## Depois do pedido
 
-Guarde o número do pedido, da comanda ou da mesa. Se a compra já terminou no próprio canal, use o pedido de balcão da simulação para experimentar a retirada e o fechamento. [Acompanhe o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido).
+Se o seu pedido está aberto para retirada, anote o número da comanda para encontrá-lo na fila. Se escolheu outro tipo de atendimento ou já concluiu a compra no canal, continue com o pedido de balcão simulado. [Acompanhe o pedido](https://os.atendi.com.br/01-primeiros-passos/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido).
