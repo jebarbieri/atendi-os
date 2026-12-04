@@ -5,7 +5,7 @@ title: Loja online do Atendi OS
 descricao: Conheça a Loja Online, o percurso do pedido e sua conexão com a operação da loja.
 tipo: visao-geral
 solucao: loja-online
-status: rascunho
+status: publicado
 publico:
   - lead
   - cliente
