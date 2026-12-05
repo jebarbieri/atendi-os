@@ -27,5 +27,8 @@
     * [Self Checkout](canais-de-entrada/self-checkout/self-checkout-visao-geral.md)
       * [Compra no Self Checkout](canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido.md)
 * Gestão de Pedidos
+  * [Em breve](gestao-de-pedidos/inicio.md)
 * Gestão + IA
+  * [Em breve](gestao-ia/inicio.md)
 * Configurações Gerais
+  * [Em breve](configuracoes-gerais/inicio.md)

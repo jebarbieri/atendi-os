@@ -98,15 +98,21 @@
           },
           {
             "group": "Gestão de Pedidos",
-            "pages": []
+            "pages": [
+              "gestao-de-pedidos/inicio"
+            ]
           },
           {
             "group": "Gestão + IA",
-            "pages": []
+            "pages": [
+              "gestao-ia/inicio"
+            ]
           },
           {
             "group": "Configurações Gerais",
-            "pages": []
+            "pages": [
+              "configuracoes-gerais/inicio"
+            ]
           }
         ]
       }
