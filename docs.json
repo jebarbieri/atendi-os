@@ -59,35 +59,30 @@
                 "pages": [
                   {
                     "group": "Loja Online",
-                    "root": "canais-de-entrada/loja-online/loja-online-visao-geral",
                     "pages": [
-                      "canais-de-entrada/loja-online/primeiro-pedido/loja-online-primeiro-pedido"
+                      "canais-de-entrada/loja-online/loja-online-visao-geral"
                     ]
                   },
                   {
                     "group": "QR Code Mesa",
-                    "root": "canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral",
                     "pages": [
                       "canais-de-entrada/qr-code-mesa/primeiro-pedido/qr-code-mesa-primeiro-pedido"
                     ]
                   },
                   {
                     "group": "QR Code Balcão",
-                    "root": "canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral",
                     "pages": [
                       "canais-de-entrada/qr-code-balcao/primeiro-pedido/qr-code-balcao-primeiro-pedido"
                     ]
                   },
                   {
                     "group": "Totem",
-                    "root": "canais-de-entrada/totem/totem-visao-geral",
                     "pages": [
                       "canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido"
                     ]
                   },
                   {
                     "group": "Self Checkout",
-                    "root": "canais-de-entrada/self-checkout/self-checkout-visao-geral",
                     "pages": [
                       "canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido"
                     ]

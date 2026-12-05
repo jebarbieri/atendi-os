@@ -16,15 +16,15 @@
       * [Pedido pelo PDV para entrega](canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md)
     * [Pedido pelo Atendi Mobile](canais-de-entrada/atendi-mobile/atendi-mobile.md)
   * Canais do Cliente
-    * [Pedido pela loja online](canais-de-entrada/loja-online/loja-online-visao-geral.md)
-      * [Pedido pela loja online na demonstração](canais-de-entrada/loja-online/primeiro-pedido/loja-online-primeiro-pedido.md)
-    * [QR Code Mesa](canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral.md)
+    * Loja Online
+      * [Pedido pela loja online](canais-de-entrada/loja-online/loja-online-visao-geral.md)
+    * QR Code Mesa
       * [Pedido pelo QR Code Mesa](canais-de-entrada/qr-code-mesa/primeiro-pedido/qr-code-mesa-primeiro-pedido.md)
-    * [QR Code Balcão](canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral.md)
+    * QR Code Balcão
       * [Pedido pelo QR Code Balcão](canais-de-entrada/qr-code-balcao/primeiro-pedido/qr-code-balcao-primeiro-pedido.md)
-    * [Totem](canais-de-entrada/totem/totem-visao-geral.md)
+    * Totem
       * [Pedido pelo totem](canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido.md)
-    * [Self Checkout](canais-de-entrada/self-checkout/self-checkout-visao-geral.md)
+    * Self Checkout
       * [Pedido pelo self-checkout](canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido.md)
 * Gestão de Pedidos
   * [Em breve](gestao-de-pedidos/inicio.md)
