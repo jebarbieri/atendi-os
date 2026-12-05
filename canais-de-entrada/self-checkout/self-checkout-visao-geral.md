@@ -36,10 +36,6 @@ Use este canal em mercados, conveniencias e outras operacoes de autoatendimento.
 
 A base atual informa que o proprio cliente registra os produtos e conclui a compra.
 
-## Conteudos relacionados
-
-- [Pagamentos](../../gestao-de-pedidos/pagamentos/pagamentos-visao-geral.md)
-- [Central de pedidos](../../gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral.md)
 
 ## Pendencias de validacao
 

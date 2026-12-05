@@ -38,10 +38,6 @@ O cliente conversa com a loja e realiza o pedido.
 
 A documentacao atual afirma que o pedido segue automaticamente para a Central de Pedidos.
 
-## Conteudos relacionados
-
-- [Central de pedidos](../../gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral.md)
-- [IA](../../gestao-ia/ia/ia-visao-geral.md)
 
 ## Pendencias de validacao
 

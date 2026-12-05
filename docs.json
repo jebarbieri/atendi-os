@@ -95,32 +95,6 @@
                 ]
               }
             ]
-          },
-          {
-            "group": "Gestão de Pedidos",
-            "root": "gestao-de-pedidos/gestao-pedidos-visao-geral",
-            "pages": [
-              "gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral",
-              "gestao-de-pedidos/unidades-operacionais/unidades-operacionais-visao-geral",
-              "gestao-de-pedidos/pagamentos/pagamentos-visao-geral",
-              "gestao-de-pedidos/entregas/entregas-visao-geral",
-              "gestao-de-pedidos/displays-operacionais/displays-operacionais-visao-geral"
-            ]
-          },
-          {
-            "group": "Gestão + IA",
-            "root": "gestao-ia/gestao-ia-visao-geral",
-            "pages": [
-              "gestao-ia/fiscal/fiscal-visao-geral",
-              "gestao-ia/fiscal/baixar-xml-notas-fiscais/fiscal-baixar-xml-notas-fiscais",
-              "gestao-ia/estoque/estoque-visao-geral",
-              "gestao-ia/financeiro/financeiro-visao-geral",
-              "gestao-ia/crm/crm-visao-geral",
-              "gestao-ia/relatorios/relatorios-visao-geral",
-              "gestao-ia/dashboards/dashboards-visao-geral",
-              "gestao-ia/ia/ia-visao-geral",
-              "gestao-ia/automacoes/automacoes-visao-geral"
-            ]
           }
         ]
       }

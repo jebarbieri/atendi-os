@@ -35,8 +35,3 @@ Use este canal quando a loja quiser ampliar a capacidade de atendimento presenci
 ## Como funciona na operacao
 
 O cliente realiza o pedido diretamente no totem e o pedido segue para a Central de Pedidos.
-
-## Conteudos relacionados
-
-- [Central de pedidos](../../gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral.md)
-- [Displays operacionais](../../gestao-de-pedidos/displays-operacionais/displays-operacionais-visao-geral.md)

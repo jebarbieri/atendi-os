@@ -36,10 +36,6 @@ Use este canal quando a loja vender pelo iFood.
 
 A documentacao atual afirma que os pedidos sao enviados automaticamente para a Central de Pedidos.
 
-## Conteudos relacionados
-
-- [Central de pedidos](../../gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral.md)
-- [Entregas](../../gestao-de-pedidos/entregas/entregas-visao-geral.md)
 
 ## Pendencias de validacao
 

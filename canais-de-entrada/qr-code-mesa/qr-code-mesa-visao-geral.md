@@ -37,8 +37,3 @@ Use este canal em restaurantes, bares e cafeterias.
 O cliente escaneia o QR Code, escolhe os produtos e envia o pedido.
 
 Depois disso, o pedido segue para a Central de Pedidos.
-
-## Conteudos relacionados
-
-- [Central de pedidos](../../gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral.md)
-- [Entregas](../../gestao-de-pedidos/entregas/entregas-visao-geral.md)

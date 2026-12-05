@@ -40,5 +40,4 @@ Depois disso, o pedido segue para a Central de Pedidos.
 
 ## Conteudos relacionados
 
-- [Central de pedidos](../../gestao-de-pedidos/central-de-pedidos/central-pedidos-visao-geral.md)
 - [Displays de vendas](../displays-de-vendas/displays-vendas-visao-geral.md)
