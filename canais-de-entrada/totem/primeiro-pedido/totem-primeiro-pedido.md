@@ -1,7 +1,7 @@
 ---
 id: produto.totem.totem-primeiro-pedido
-titulo: Pedido pelo Totem
-title: Pedido pelo Totem
+titulo: Pedido pelo totem
+title: Pedido pelo totem
 descricao: Escolha os itens na tela de autoatendimento da loja.
 description: Escolha os itens na tela de autoatendimento da loja.
 tipo: tutorial

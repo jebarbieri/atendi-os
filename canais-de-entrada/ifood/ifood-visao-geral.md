@@ -1,7 +1,7 @@
 ---
 id: produto.ifood.visao-geral
-titulo: iFood como canal de entrada
-title: iFood como canal de entrada
+titulo: Pedido pelo iFood
+title: Pedido pelo iFood
 descricao: Apresenta o iFood como origem de pedidos encaminhados para a operacao do Atendi OS.
 description: Apresenta o iFood como origem de pedidos encaminhados para a operacao do Atendi OS.
 tipo: visao-geral
@@ -18,7 +18,7 @@ palavras_chave:
   - marketplace integrado
 atualizado_em: 2026-12-05
 ---
-# iFood como canal de entrada
+# Pedido pelo iFood
 
 ## O que e
 

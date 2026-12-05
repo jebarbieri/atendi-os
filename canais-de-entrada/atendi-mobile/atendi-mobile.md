@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-mobile.atendi-mobile
-titulo: Atendi Mobile
-title: Atendi Mobile
+titulo: Pedido pelo Atendi Mobile
+title: Pedido pelo Atendi Mobile
 descricao: Envie um pedido pelo aplicativo da equipe enquanto atende o cliente.
 description: Envie um pedido pelo aplicativo da equipe enquanto atende o cliente.
 tipo: visao-geral

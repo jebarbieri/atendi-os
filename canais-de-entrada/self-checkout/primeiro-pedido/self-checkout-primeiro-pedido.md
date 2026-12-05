@@ -1,7 +1,7 @@
 ---
 id: produto.self-checkout.self-checkout-primeiro-pedido
-titulo: Compra no Self Checkout
-title: Compra no Self Checkout
+titulo: Pedido pelo self-checkout
+title: Pedido pelo self-checkout
 descricao: Leia o código de barras dos produtos e finalize a compra no terminal.
 description: Leia o código de barras dos produtos e finalize a compra no terminal.
 tipo: tutorial

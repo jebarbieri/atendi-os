@@ -1,7 +1,7 @@
 ---
 id: produto.qr-code-mesa.qr-code-mesa-primeiro-pedido
-titulo: Pedido pelo QR Code da mesa
-title: Pedido pelo QR Code da mesa
+titulo: Pedido pelo QR Code Mesa
+title: Pedido pelo QR Code Mesa
 descricao: Use o celular para pedir e lançar o consumo na mesa.
 description: Use o celular para pedir e lançar o consumo na mesa.
 tipo: tutorial

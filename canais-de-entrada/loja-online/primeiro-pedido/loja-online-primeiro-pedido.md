@@ -1,7 +1,7 @@
 ---
 id: produto.loja-online.loja-online-primeiro-pedido
-titulo: Pedido pela Loja Online
-title: Pedido pela Loja Online
+titulo: Pedido pela loja online na demonstração
+title: Pedido pela loja online na demonstração
 descricao: Escolha produtos pelo link da loja e teste uma entrega ou retirada.
 description: Escolha produtos pelo link da loja e teste uma entrega ou retirada.
 tipo: tutorial

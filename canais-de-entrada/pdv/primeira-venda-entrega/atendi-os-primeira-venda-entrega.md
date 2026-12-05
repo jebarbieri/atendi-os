@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda-entrega
-titulo: Venda entrega
-title: Venda entrega
+titulo: Pedido pelo PDV para entrega
+title: Pedido pelo PDV para entrega
 descricao: Envie um pedido de entrega pelo PDV e confira o endereço, a forma de pagamento e o valor da comanda no Atendi OS.
 tipo: tutorial
 solucao: pdv

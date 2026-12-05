@@ -24,14 +24,14 @@ Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode montar e 
 ## Canais da Equipe
 
 - **Ponto de Venda (PDV)**
-  - [Venda balcão](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda)
-  - [Venda mesa](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
-  - [Venda entrega](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
-- [Atendi Mobile](https://os.atendi.com.br/canais-de-entrada/atendi-mobile/atendi-mobile)
+  - [Pedido pelo balcão](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda)
+  - [Pedido pelo PDV para mesa](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
+  - [Pedido pelo PDV para entrega](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
+- [Pedido pelo Atendi Mobile](https://os.atendi.com.br/canais-de-entrada/atendi-mobile/atendi-mobile)
 
 ## Canais do Cliente
 
-- [Loja Online](https://os.atendi.com.br/canais-de-entrada/loja-online/loja-online-visao-geral)
+- [Pedido pela loja online](https://os.atendi.com.br/canais-de-entrada/loja-online/loja-online-visao-geral)
 - [QR Code Mesa](https://os.atendi.com.br/canais-de-entrada/qr-code-mesa/qr-code-mesa-visao-geral)
 - [QR Code Balcão](https://os.atendi.com.br/canais-de-entrada/qr-code-balcao/qr-code-balcao-visao-geral)
 - [Totem](https://os.atendi.com.br/canais-de-entrada/totem/totem-visao-geral)
@@ -39,6 +39,6 @@ Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode montar e 
 
 ## Conteúdos relacionados
 
-- [WhatsApp](https://os.atendi.com.br/canais-de-entrada/whatsapp/whatsapp-visao-geral)
-- [iFood](https://os.atendi.com.br/canais-de-entrada/ifood/ifood-visao-geral)
+- [Pedido pelo WhatsApp](https://os.atendi.com.br/canais-de-entrada/whatsapp/whatsapp-visao-geral)
+- [Pedido pelo iFood](https://os.atendi.com.br/canais-de-entrada/ifood/ifood-visao-geral)
 - [Displays de Vendas](https://os.atendi.com.br/canais-de-entrada/displays-de-vendas/displays-vendas-visao-geral)

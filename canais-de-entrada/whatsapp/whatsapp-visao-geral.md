@@ -1,7 +1,7 @@
 ---
 id: produto.whatsapp.visao-geral
-titulo: WhatsApp como canal de pedidos
-title: WhatsApp como canal de pedidos
+titulo: Pedido pelo WhatsApp
+title: Pedido pelo WhatsApp
 descricao: Apresenta o WhatsApp como canal de entrada para pedidos conectados a operacao.
 description: Apresenta o WhatsApp como canal de entrada para pedidos conectados a operacao.
 tipo: visao-geral
@@ -18,7 +18,7 @@ palavras_chave:
   - venda por whatsapp
 atualizado_em: 2026-12-05
 ---
-# WhatsApp como canal de pedidos
+# Pedido pelo WhatsApp
 
 ## O que e
 

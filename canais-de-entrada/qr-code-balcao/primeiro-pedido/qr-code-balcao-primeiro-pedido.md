@@ -1,7 +1,7 @@
 ---
 id: produto.qr-code-balcao.qr-code-balcao-primeiro-pedido
-titulo: Pedido pelo QR Code do balcão
-title: Pedido pelo QR Code do balcão
+titulo: Pedido pelo QR Code Balcão
+title: Pedido pelo QR Code Balcão
 descricao: Faça o pedido pelo celular e acompanhe a retirada no balcão.
 description: Faça o pedido pelo celular e acompanhe a retirada no balcão.
 tipo: tutorial

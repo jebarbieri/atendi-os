@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda
-titulo: Venda balcão
-title: Venda balcão
+titulo: Pedido pelo balcão
+title: Pedido pelo balcão
 descricao: Envie um pedido de balcão pelo PDV no navegador e confira a comanda recebida no Atendi OS.
 tipo: tutorial
 solucao: pdv

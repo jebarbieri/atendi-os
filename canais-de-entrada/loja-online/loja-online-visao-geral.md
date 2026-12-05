@@ -1,7 +1,7 @@
 ---
 id: produto.loja-online.visao-geral
-titulo: Loja online
-title: Loja online
+titulo: Pedido pela loja online
+title: Pedido pela loja online
 descricao: Faça um pedido na Loja Online e acompanhe o atendimento até a saída para entrega.
 tipo: tutorial
 solucao: loja-online
