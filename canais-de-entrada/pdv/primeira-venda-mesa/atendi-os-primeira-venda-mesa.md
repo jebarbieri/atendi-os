@@ -1,7 +1,7 @@
 ---
 id: produto.atendi-os.primeira-venda-mesa
-titulo: Pedido pelo PDV para mesa
-title: Pedido pelo PDV para mesa
+titulo: Pedido na mesa
+title: Pedido na mesa
 descricao: Envie um pedido de mesa pelo PDV e confira os itens e o valor atualizado da comanda.
 tipo: tutorial
 solucao: pdv

@@ -25,9 +25,12 @@ Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode montar e 
 
 - **Ponto de Venda (PDV)**
   - [Pedido pelo balcão](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda)
-  - [Pedido pelo PDV para mesa](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
-  - [Pedido pelo PDV para entrega](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
-- [Pedido pelo Atendi Mobile](https://os.atendi.com.br/canais-de-entrada/atendi-mobile/atendi-mobile)
+  - [Pedido na mesa](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa)
+  - [Pedido para entrega](https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega)
+- **Atendi Mobile**
+  - [Pedido pelo balcão](https://os.atendi.com.br/canais-de-entrada/atendi-mobile/pedido-balcao)
+  - [Pedido na mesa](https://os.atendi.com.br/canais-de-entrada/atendi-mobile/pedido-mesa)
+  - [Pedido para entrega](https://os.atendi.com.br/canais-de-entrada/atendi-mobile/pedido-entrega)
 
 ## Canais do Cliente
 

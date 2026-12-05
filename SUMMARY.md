@@ -12,9 +12,12 @@
   * Canais da Equipe
     * Ponto de Venda
       * [Pedido pelo balcão](canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda.md)
-      * [Pedido pelo PDV para mesa](canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa.md)
-      * [Pedido pelo PDV para entrega](canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md)
-    * [Pedido pelo Atendi Mobile](canais-de-entrada/atendi-mobile/atendi-mobile.md)
+      * [Pedido na mesa](canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa.md)
+      * [Pedido para entrega](canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega.md)
+    * Atendi Mobile
+      * [Pedido pelo balcão](canais-de-entrada/atendi-mobile/pedido-balcao.md)
+      * [Pedido na mesa](canais-de-entrada/atendi-mobile/pedido-mesa.md)
+      * [Pedido para entrega](canais-de-entrada/atendi-mobile/pedido-entrega.md)
   * Canais do Cliente
     * Loja Online
       * [Pedido pela loja online](canais-de-entrada/loja-online/loja-online-visao-geral.md)

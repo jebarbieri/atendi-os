@@ -51,7 +51,14 @@
                       "canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega"
                     ]
                   },
-                  "canais-de-entrada/atendi-mobile/atendi-mobile"
+                  {
+                    "group": "Atendi Mobile",
+                    "pages": [
+                      "canais-de-entrada/atendi-mobile/pedido-balcao",
+                      "canais-de-entrada/atendi-mobile/pedido-mesa",
+                      "canais-de-entrada/atendi-mobile/pedido-entrega"
+                    ]
+                  }
                 ]
               },
               {
