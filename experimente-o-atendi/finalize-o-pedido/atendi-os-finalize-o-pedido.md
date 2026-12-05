@@ -71,7 +71,7 @@ Quando aparecer **Conta fechada**, clique em **OK** e volte à janela do Atendi 
 
 Abra **Pedidos em andamento**. Na faixa inferior, confira quais comandas continuam abertas. Na imagem, a **2003** continua na fila depois do fechamento da **2002**.
 
-> **Nota:** O Atendi OS registra cada pedido nessa lista assim que ele chega. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
+> **Nota:** Assim que recebe o pedido, o Atendi OS registra a comanda em **Pedidos em andamento**. Quando você fecha a conta, a comanda sai dessa lista e aparece em **Pedidos Finalizados**. O valor da venda entra no faturamento do dia do fechamento.
 
 ### 7. Localize a venda em Pedidos Finalizados
 
