@@ -26,3 +26,6 @@
       * [Pedido pelo Totem](canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido.md)
     * [Self Checkout](canais-de-entrada/self-checkout/self-checkout-visao-geral.md)
       * [Compra no Self Checkout](canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido.md)
+* Gestão de Pedidos
+* Gestão + IA
+* Configurações Gerais

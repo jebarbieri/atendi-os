@@ -95,6 +95,18 @@
                 ]
               }
             ]
+          },
+          {
+            "group": "Gestão de Pedidos",
+            "pages": []
+          },
+          {
+            "group": "Gestão + IA",
+            "pages": []
+          },
+          {
+            "group": "Configurações Gerais",
+            "pages": []
           }
         ]
       }
