@@ -24,8 +24,6 @@ Em todos os canais de entrada o pedido começa do mesmo jeito. A equipe ou o cli
 
 Com a loja de demonstração preparada, abra o **Ponto de Venda** em **Canais de Entrada** e entre no PDV. Tenha em mãos o nome, o telefone e o endereço de entrega do cliente. Você vai enviar pelo PDV um pedido de carregador de celular e confirmar o pedido em **Pedidos em andamento**.
 
-> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
-
 ## Passo a passo
 
 ### 1. Adicione o carregador ao pedido
@@ -129,5 +127,3 @@ Na linha de acompanhamento, confira se **Confirmado** ficou verde. O botão que 
 ## Resultado esperado
 
 Em **Pedidos em andamento**, a comanda de entrega **1001** reúne o carregador, o endereço e a forma de pagamento escolhida. O valor de **40 reais e 80 centavos** em **Total a Pagar** inclui a entrega, e a marca verde em **Confirmado** indica que a loja confirmou o pedido.
-
-> **Nota:** A comanda aparece nessa tela assim que o Atendi OS recebe e registra o pedido. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

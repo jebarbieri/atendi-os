@@ -79,5 +79,3 @@ Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior,
 ## Resultado esperado
 
 A presença da mesma comanda e do mesmo produto em **Pedidos em andamento** confirma que a loja recebeu o pedido. No exemplo, a comanda de balcão **2003** mostra um pão de queijo por **4 reais**, com o status **aguardando produção**.
-
-> **Nota:** A comanda aparece nessa tela assim que o Atendi OS recebe e registra o pedido. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

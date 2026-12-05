@@ -36,7 +36,7 @@ Use este canal em operacoes de balcao.
 
 O cliente acessa o cardapio digital pelo QR Code e envia o pedido.
 
-> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
+O Atendi OS recebe o pedido e o registra em **Pedidos em andamento**.
 
 ## Conteudos relacionados
 

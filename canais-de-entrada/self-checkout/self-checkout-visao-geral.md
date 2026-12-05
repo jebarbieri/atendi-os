@@ -35,5 +35,3 @@ Use este canal em mercados, conveniencias e outras operacoes de autoatendimento.
 ## Como funciona na operacao
 
 A base atual informa que o proprio cliente registra os produtos e conclui a compra.
-
-> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

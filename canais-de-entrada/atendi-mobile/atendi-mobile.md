@@ -22,5 +22,3 @@ Use o Atendi Mobile para enviar pedidos enquanto circula pela loja. Para testar 
 1. Conecte o dispositivo à rede da loja, abra o Atendi Mobile e entre com seu usuário de funcionário.
 2. Escolha o modo de atendimento disponível para seu usuário. Para atender uma mesa, por exemplo, selecione a mesa ou comanda antes de lançar os itens.
 3. Adicione um produto, confira a quantidade e envie o pedido. Consulte a conta para verificar se o item entrou no atendimento escolhido.
-
-> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

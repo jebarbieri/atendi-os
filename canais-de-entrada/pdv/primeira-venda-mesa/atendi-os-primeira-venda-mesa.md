@@ -24,8 +24,6 @@ Em todos os canais de entrada o pedido começa do mesmo jeito. A equipe ou o cli
 
 Com a loja de demonstração preparada, use o Ponto de Venda (PDV) para lançar uma água mineral com gelo na mesa **4**. Depois do envio, você vai conferir o valor da conta e localizar a comanda em **Pedidos em andamento**.
 
-> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
-
 ## Passo a passo
 
 ### 1. Entre no PDV

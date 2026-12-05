@@ -71,6 +71,4 @@ Passe o código de barras de um produto pelo leitor e conclua a compra no termin
 
 ## Depois do pedido
 
-> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
-
 Se o seu pedido está aberto para retirada, anote o número da comanda para encontrá-lo na fila. Se escolheu outro tipo de atendimento ou já concluiu a compra no canal, continue com o pedido de balcão simulado. [Acompanhe o pedido](https://os.atendi.com.br/experimente-o-atendi/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido).

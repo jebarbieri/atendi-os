@@ -117,5 +117,3 @@ Se a loja enviar o aviso pelo WhatsApp, confira o mesmo número e o texto **Saiu
 ## Resultado esperado
 
 O cliente consegue identificar o pedido pelo número e consultar se ele foi enviado, confirmado ou despachado. A equipe localiza a comanda correspondente em **Pedidos em andamento**. No exemplo, a comanda é a **4004** e o acompanhamento informa **O pedido saiu para entrega.**
-
-> **Nota:** A comanda aparece nessa tela assim que o Atendi OS recebe e registra o pedido. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

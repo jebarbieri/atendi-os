@@ -21,8 +21,6 @@ atualizado_em: 2026-12-05
 
 Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode montar e enviar o pedido durante o atendimento, ou o cliente pode fazer isso por conta própria.
 
-> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
-
 ## Canais da Equipe
 
 - **Ponto de Venda (PDV)**
