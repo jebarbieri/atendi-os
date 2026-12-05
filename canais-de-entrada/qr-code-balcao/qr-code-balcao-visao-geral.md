@@ -16,7 +16,7 @@ palavras_chave:
   - qr code balcao
   - pedido no balcao
   - cardapio por qr code
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-05
 ---
 # QR Code balcao
 
@@ -36,7 +36,7 @@ Use este canal em operacoes de balcao.
 
 O cliente acessa o cardapio digital pelo QR Code e envia o pedido.
 
-Depois disso, o pedido segue para a Central de Pedidos.
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Conteudos relacionados
 

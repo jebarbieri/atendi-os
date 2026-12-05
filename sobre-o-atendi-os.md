@@ -15,7 +15,7 @@ palavras_chave:
   - o que é o Atendi OS
   - pedidos da loja
   - loja de demonstração
-atualizado_em: 2026-12-04
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/sobre-o-atendi-os
 ---
 
@@ -25,9 +25,11 @@ O Atendi OS é a plataforma que reúne balcão, Loja Online, WhatsApp e autoaten
 
 ## Do pedido ao resultado do dia
 
-**Canais de Entrada.** No balcão, a equipe registra a venda no Ponto de Venda (PDV). Quem prefere comprar por conta própria pode usar a Loja Online, um QR Code ou o Totem. Se a sua loja oferece serviços, o atendimento também pode começar com um pedido de agendamento pelo WhatsApp.
+**Canais de Entrada.** No balcão, a equipe monta e envia o pedido pelo Ponto de Venda (PDV). Quem prefere comprar por conta própria pode usar a Loja Online, um QR Code ou o Totem. Se a sua loja oferece serviços, o atendimento também pode começar com um pedido de agendamento pelo WhatsApp.
 
 **Gestão de Pedidos.** Imagine que uma cliente compre uma camiseta pelo celular para retirar na loja. A equipe localiza a comanda em **Pedidos em andamento**, confere o tamanho e separa a peça. Quando a equipe marca o pedido como pronto, quem atende no balcão sabe que já pode entregá-lo.
+
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 **Gestão + IA.** Ao fechar a conta, você vê quanto a venda acrescentou ao faturamento do dia. Pode comparar as vendas por produto e pedir ao **Atendi IA** que ajuste um preço do catálogo para uma promoção. Se precisar emitir notas fiscais, há o **Atendi OS + Fiscal**. O **Atendi OS + ERP** inclui também estoque, compras e financeiro.
 

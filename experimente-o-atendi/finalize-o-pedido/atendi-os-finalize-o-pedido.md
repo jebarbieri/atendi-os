@@ -17,7 +17,7 @@ palavras_chave:
   - finalizar pedido de balcão
   - localizar comanda em pedidos finalizados
   - conferir o total de vendas do dia
-atualizado_em: 2026-12-04
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/experimente-o-atendi/finalize-o-pedido/atendi-os-finalize-o-pedido
 ---
 
@@ -70,6 +70,8 @@ Quando aparecer **Conta fechada**, clique em **OK** e volte à janela do Atendi 
 ![Pedidos em andamento após o fechamento, com os números das comandas que continuam abertas ampliados](https://atendi.com.br/atendios/experimente-o-atendi/finalize-o-pedido/imagens/06-conferir-pedidos-em-andamento.webp)
 
 Abra **Pedidos em andamento**. Na faixa inferior, confira quais comandas continuam abertas. Na imagem, a **2003** continua na fila depois do fechamento da **2002**.
+
+> **Nota:** O Atendi OS registra cada pedido nessa lista assim que ele chega. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ### 7. Localize a venda em Pedidos Finalizados
 

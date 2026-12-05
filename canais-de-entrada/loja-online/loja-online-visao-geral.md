@@ -17,7 +17,7 @@ palavras_chave:
   - pedido para entrega ou retirada
   - onde aparece o pedido da loja online
   - acompanhar pedido pelo whatsapp
-atualizado_em: 2026-12-04
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/canais-de-entrada/loja-online/loja-online-visao-geral
 ---
 
@@ -67,6 +67,8 @@ Anote o número que aparece no topo do painel. No exemplo, o pedido **4004** exi
 
 Se você faz parte da equipe, abra **Pedidos em andamento** no Atendi OS. Procure o número na coluna **Conta** ou entre as comandas no rodapé. O pedido do exemplo aparece como **Comanda E-commerce: 4004**.
 
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja. A loja confirma o pedido depois.
+
 <div align="center" className="flex justify-center">
   <img src="https://atendi.com.br/atendios/canais-de-entrada/loja-online/imagens/07-cartao-do-pedido-no-painel.webp" alt="Cartão de exemplo 4003 no painel Gestão de pedidos com o canal Loja Online, dois itens e o ícone do WhatsApp" width="520" />
 </div>
@@ -115,3 +117,5 @@ Se a loja enviar o aviso pelo WhatsApp, confira o mesmo número e o texto **Saiu
 ## Resultado esperado
 
 O cliente consegue identificar o pedido pelo número e consultar se ele foi enviado, confirmado ou despachado. A equipe localiza a comanda correspondente em **Pedidos em andamento**. No exemplo, a comanda é a **4004** e o acompanhamento informa **O pedido saiu para entrega.**
+
+> **Nota:** A comanda aparece nessa tela assim que o Atendi OS recebe e registra o pedido. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

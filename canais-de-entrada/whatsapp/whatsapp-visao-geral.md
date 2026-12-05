@@ -16,7 +16,7 @@ palavras_chave:
   - pedido pelo whatsapp
   - whatsapp da loja
   - venda por whatsapp
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-05
 ---
 # WhatsApp como canal de pedidos
 
@@ -36,8 +36,7 @@ Use este canal quando a loja vender por WhatsApp.
 
 O cliente conversa com a loja e realiza o pedido.
 
-A documentacao atual afirma que o pedido segue automaticamente para a Central de Pedidos.
-
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Pendencias de validacao
 

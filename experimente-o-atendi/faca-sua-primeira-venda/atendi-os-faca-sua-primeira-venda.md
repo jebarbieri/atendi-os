@@ -12,7 +12,7 @@ publico:
 palavras_chave:
   - venda de teste
   - canais de entrada
-atualizado_em: 2026-12-04
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/experimente-o-atendi/faca-sua-primeira-venda/atendi-os-faca-sua-primeira-venda
 ---
 
@@ -70,5 +70,7 @@ Passe o código de barras de um produto pelo leitor e conclua a compra no termin
 </Card>
 
 ## Depois do pedido
+
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 Se o seu pedido está aberto para retirada, anote o número da comanda para encontrá-lo na fila. Se escolheu outro tipo de atendimento ou já concluiu a compra no canal, continue com o pedido de balcão simulado. [Acompanhe o pedido](https://os.atendi.com.br/experimente-o-atendi/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido).

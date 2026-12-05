@@ -16,7 +16,7 @@ palavras_chave:
   - self checkout
   - caixa autonomo
   - compra sem atendente
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-05
 ---
 # Self checkout
 
@@ -36,7 +36,4 @@ Use este canal em mercados, conveniencias e outras operacoes de autoatendimento.
 
 A base atual informa que o proprio cliente registra os produtos e conclui a compra.
 
-
-## Pendencias de validacao
-
-- Confirmar se todo fluxo de self checkout passa pela Central de Pedidos ou se existem excecoes conforme a operacao.
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

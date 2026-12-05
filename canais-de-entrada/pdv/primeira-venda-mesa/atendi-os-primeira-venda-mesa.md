@@ -2,7 +2,7 @@
 id: produto.atendi-os.primeira-venda-mesa
 titulo: Venda mesa
 title: Venda mesa
-descricao: Registre um pedido de mesa no PDV e confira os itens e o valor atualizado da comanda.
+descricao: Envie um pedido de mesa pelo PDV e confira os itens e o valor atualizado da comanda.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -16,13 +16,15 @@ palavras_chave:
   - informar o número da mesa no PDV
   - enviar pedido de garçom
   - conferir a comanda da mesa
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-mesa/atendi-os-primeira-venda-mesa
 ---
 
 Em todos os canais de entrada o pedido começa do mesmo jeito. A equipe ou o cliente escolhe os produtos e os adiciona ao carrinho. A forma de identificar e enviar o pedido varia conforme o canal e o atendimento.
 
 Com a loja de demonstração preparada, use o Ponto de Venda (PDV) para lançar uma água mineral com gelo na mesa **4**. Depois do envio, você vai conferir o valor da conta e localizar a comanda em **Pedidos em andamento**.
+
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Passo a passo
 
@@ -71,6 +73,8 @@ Na mesa **4**, a água com gelo é o primeiro item. O **Subtotal** é de 4 reais
 ![Pedidos em andamento com a mesa 4 selecionada na faixa inferior e ampliação das colunas Conta e Status](https://atendi.com.br/atendios/canais-de-entrada/pdv/primeira-venda-mesa/imagens/07-localizar-comanda.webp)
 
 Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior, selecione a mesa **4** para ver os itens da comanda.
+
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Resultado esperado
 

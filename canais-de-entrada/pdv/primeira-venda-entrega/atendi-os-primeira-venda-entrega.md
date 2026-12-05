@@ -2,7 +2,7 @@
 id: produto.atendi-os.primeira-venda-entrega
 titulo: Venda entrega
 title: Venda entrega
-descricao: Registre uma venda para entrega no PDV e confira o endereço, a forma de pagamento e o valor da comanda em Pedidos em andamento.
+descricao: Envie um pedido de entrega pelo PDV e confira o endereço, a forma de pagamento e o valor da comanda no Atendi OS.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -16,13 +16,15 @@ palavras_chave:
   - cadastrar endereço de entrega do cliente
   - escolher pagamento na entrega
   - confirmar pedido de delivery
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda-entrega/atendi-os-primeira-venda-entrega
 ---
 
 Em todos os canais de entrada o pedido começa do mesmo jeito. A equipe ou o cliente escolhe os produtos e os adiciona ao carrinho. A forma de identificar e enviar o pedido varia conforme o canal e o atendimento.
 
-Com a loja de demonstração preparada, abra o **Ponto de Venda** em **Canais de Entrada** e entre no PDV. Tenha em mãos o nome, o telefone e o endereço de entrega do cliente. Você vai registrar a venda de um carregador de celular e confirmar o pedido em **Pedidos em andamento**.
+Com a loja de demonstração preparada, abra o **Ponto de Venda** em **Canais de Entrada** e entre no PDV. Tenha em mãos o nome, o telefone e o endereço de entrega do cliente. Você vai enviar pelo PDV um pedido de carregador de celular e confirmar o pedido em **Pedidos em andamento**.
+
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Passo a passo
 
@@ -108,6 +110,8 @@ Em **Como vai pagar o pedido?**, use a lupa para selecionar a forma de pagamento
 
 Volte à janela do Atendi OS e abra **Pedidos em andamento**. Localize **Carregador de Celular** na coluna **Produto** e confira o número em **Conta**. No exemplo, aparece **Comanda Entrega: 1001**. Clique em **1001** na faixa inferior para abrir os detalhes.
 
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
+
 ### 12. Confira os valores e confirme o pedido
 
 ![Detalhes da comanda 1001 com os valores de consumo, entrega e total, a etapa Recebido e o botão Confirmar](https://atendi.com.br/atendios/canais-de-entrada/pdv/primeira-venda-entrega/imagens/12-confirmar-pedido.webp)
@@ -125,3 +129,5 @@ Na linha de acompanhamento, confira se **Confirmado** ficou verde. O botão que 
 ## Resultado esperado
 
 Em **Pedidos em andamento**, a comanda de entrega **1001** reúne o carregador, o endereço e a forma de pagamento escolhida. O valor de **40 reais e 80 centavos** em **Total a Pagar** inclui a entrega, e a marca verde em **Confirmado** indica que a loja confirmou o pedido.
+
+> **Nota:** A comanda aparece nessa tela assim que o Atendi OS recebe e registra o pedido. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

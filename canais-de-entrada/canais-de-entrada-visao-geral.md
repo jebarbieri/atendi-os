@@ -16,10 +16,12 @@ palavras_chave:
   - canais de entrada
   - por onde o pedido entra
   - origens do pedido
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-05
 ---
 
-Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode registrar a venda durante o atendimento, ou o cliente pode fazer o pedido por conta própria.
+Em **Canais de Entrada**, escolha onde o pedido começa. A equipe pode montar e enviar o pedido durante o atendimento, ou o cliente pode fazer isso por conta própria.
+
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Canais da Equipe
 

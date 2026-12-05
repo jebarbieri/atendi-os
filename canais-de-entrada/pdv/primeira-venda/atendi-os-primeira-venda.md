@@ -2,7 +2,7 @@
 id: produto.atendi-os.primeira-venda
 titulo: Venda balcão
 title: Venda balcão
-descricao: Envie um pedido de balcão pelo PDV no navegador e confira a comanda em Pedidos em andamento.
+descricao: Envie um pedido de balcão pelo PDV no navegador e confira a comanda recebida no Atendi OS.
 tipo: tutorial
 solucao: pdv
 status: rascunho
@@ -16,7 +16,7 @@ palavras_chave:
   - vender no balcão pelo navegador
   - adicionar produto ao carrinho do PDV
   - encontrar pedido de balcão
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/canais-de-entrada/pdv/primeira-venda/atendi-os-primeira-venda
 ---
 
@@ -74,6 +74,10 @@ Depois do envio, o PDV substitui **Pedido Novo** pelo número da comanda. No exe
 
 Volte à janela do Atendi OS e abra **Pedidos em andamento**. Na faixa inferior, selecione o número que você anotou. Na coluna **Conta**, confira o número da comanda e, em **Produto**, o item enviado.
 
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
+
 ## Resultado esperado
 
 A presença da mesma comanda e do mesmo produto em **Pedidos em andamento** confirma que a loja recebeu o pedido. No exemplo, a comanda de balcão **2003** mostra um pão de queijo por **4 reais**, com o status **aguardando produção**.
+
+> **Nota:** A comanda aparece nessa tela assim que o Atendi OS recebe e registra o pedido. Nesse momento, o sistema também o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

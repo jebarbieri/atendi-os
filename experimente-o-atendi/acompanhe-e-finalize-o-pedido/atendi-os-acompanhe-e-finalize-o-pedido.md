@@ -18,7 +18,7 @@ palavras_chave:
   - registrar entrega do pedido
   - movimento de vendas em tempo real
   - quais produtos estão vendendo hoje
-atualizado_em: 2026-12-04
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/experimente-o-atendi/acompanhe-e-finalize-o-pedido/atendi-os-acompanhe-e-finalize-o-pedido
 ---
 
@@ -33,6 +33,8 @@ Para seguir as imagens, use o pedido de balcão simulado na instalação. No exe
 ![Pedidos em andamento com as comandas da demonstração e uma ampliação das colunas Conta e Status do pedido 2002](https://atendi.com.br/atendios/experimente-o-atendi/acompanhe-e-finalize-o-pedido/imagens/01-localizar-comanda.webp)
 
 No Atendi OS, abra **Pedidos em andamento**. Localize a comanda na coluna **Conta** e confira o item em **Produto**. Se você seguiu o tutorial de venda no balcão, o número do exemplo é **2003**.
+
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ### 2. Abra o painel de produção
 

@@ -13,7 +13,7 @@ publico:
 palavras_chave:
   - Totem
   - pedido de teste
-atualizado_em: 2026-12-03
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/canais-de-entrada/totem/primeiro-pedido/totem-primeiro-pedido
 ---
 
@@ -22,3 +22,5 @@ pagina_url: https://os.atendi.com.br/canais-de-entrada/totem/primeiro-pedido/tot
 1. Inicie o atendimento na tela do Totem da loja de demonstração.
 2. Selecione um produto no catálogo e adicione-o ao carrinho. Confira os itens, as quantidades e o total antes de seguir para a finalização.
 3. Siga a orientação de pagamento exibida pelo Totem e guarde a identificação do pedido. Se o pagamento for no caixa, apresente essa identificação à equipe.
+
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

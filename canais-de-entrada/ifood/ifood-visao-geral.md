@@ -16,7 +16,7 @@ palavras_chave:
   - ifood
   - pedido do ifood
   - marketplace integrado
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-05
 ---
 # iFood como canal de entrada
 
@@ -34,8 +34,9 @@ Use este canal quando a loja vender pelo iFood.
 
 ## Como funciona na operacao
 
-A documentacao atual afirma que os pedidos sao enviados automaticamente para a Central de Pedidos.
+Com a integração ativa, o iFood envia os pedidos ao Atendi OS.
 
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ## Pendencias de validacao
 

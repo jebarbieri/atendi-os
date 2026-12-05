@@ -16,7 +16,7 @@ palavras_chave:
   - totem
   - autoatendimento no totem
   - pedido no totem
-atualizado_em: 2026-07-19
+atualizado_em: 2026-12-05
 ---
 # Totem de autoatendimento
 
@@ -34,4 +34,6 @@ Use este canal quando a loja quiser ampliar a capacidade de atendimento presenci
 
 ## Como funciona na operacao
 
-O cliente realiza o pedido diretamente no totem e o pedido segue para a Central de Pedidos.
+O cliente escolhe os produtos e envia o pedido pelo Totem.
+
+> **Nota:** Assim que recebe o pedido, o Atendi OS o registra em **Pedidos em andamento** e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.

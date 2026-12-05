@@ -15,7 +15,7 @@ palavras_chave:
   - baixar Atendi OS
   - instalar Atendi OS no Windows
   - loja de demonstração
-atualizado_em: 2026-12-04
+atualizado_em: 2026-12-05
 pagina_url: https://os.atendi.com.br/experimente-o-atendi/download-e-instalacao/atendi-os-download-e-instalacao
 ---
 
@@ -54,6 +54,8 @@ Clique em **Simular pedidos**. A demonstração envia três pedidos à loja, um 
 ![Tela completa de Pedidos em andamento com os três pedidos simulados e o aviso Os pedidos chegaram!](https://atendi.com.br/atendios/experimente-o-atendi/download-e-instalacao/imagens/06-pedidos-recebidos.png)
 
 Ao ver **Os pedidos chegaram!**, confira a coluna **Observações** em **Pedidos em andamento**. Ela mostra como cada um dos três pedidos começou.
+
+> **Nota:** Assim que o pedido chega, o Atendi OS o registra nessa tela e o encaminha para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
 
 ### 4. Explore os canais de entrada
 
