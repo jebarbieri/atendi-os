@@ -101,7 +101,7 @@
           {
             "group": "Gestão de Pedidos",
             "pages": [
-              "gestao-de-pedidos/inicio"
+              "gestao-de-pedidos/fluxo-do-pedido/gestao-de-pedidos-fluxo-do-pedido"
             ]
           },
           {
