@@ -61,10 +61,10 @@ Anote o número no topo do painel. No exemplo, o **Pedido 4008** mostra **Pedido
 ### 6. Reabra o carrinho para acompanhar
 
 <div align="center" className="flex justify-center">
-  <img src="https://atendi.com.br/atendios/canais-de-entrada/qr-code-balcao/primeiro-pedido/imagens/06-pedido-reaberto.webp" alt="Pedido 4008 reaberto aguardando confirmação, sem o item e com total zerado" width="499" />
+  <img src="https://atendi.com.br/atendios/canais-de-entrada/qr-code-balcao/primeiro-pedido/imagens/06-pedido-reaberto.webp" alt="Pedido 4008 confirmado, com macarrão e total de 6 reais e 50 centavos" width="499" />
 </div>
 
-Volte ao cardápio e toque no ícone do carrinho, indicado por **acompanhar pedido**, para consultar o último pedido enviado. Confira o número e a mensagem atual. No teste, ao reabrir o pedido 4008, o item não apareceu e o total passou a zero. Se houver divergência, peça à equipe para conferir o pedido e o pagamento antes de enviá-lo novamente.
+Volte ao cardápio e toque no ícone do carrinho, indicado por **acompanhar pedido**, para consultar o último pedido enviado. Confira o número, os itens, o total e a mensagem atual. No exemplo, o pedido **4008** está confirmado e a tela informa que está sendo preparado. O macarrão e o **Total** continuam em **6 reais e 50 centavos**. Aguarde a indicação de que o pedido está pronto para retirar.
 
 ## Resultado esperado
 
