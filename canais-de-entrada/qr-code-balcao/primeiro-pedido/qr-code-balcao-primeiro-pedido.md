@@ -2,7 +2,7 @@
 id: produto.qr-code-balcao.qr-code-balcao-primeiro-pedido
 titulo: Pedido pelo QR Code Balcão
 title: Pedido pelo QR Code Balcão
-descricao: Escolha produtos pelo celular, informe os dados e prepare o envio do pedido no balcão.
+descricao: Escolha produtos pelo celular, envie o pedido no balcão e acompanhe a resposta da loja.
 tipo: tutorial
 solucao: qr-code-balcao
 status: precisa-revisao
@@ -15,7 +15,7 @@ palavras_chave:
   - pedir pelo celular no balcão
   - fazer pedido para levar
   - consumir no local
-atualizado_em: 2026-12-05
+atualizado_em: 2026-12-06
 pagina_url: https://os.atendi.com.br/canais-de-entrada/qr-code-balcao/primeiro-pedido/qr-code-balcao-primeiro-pedido
 video_url: https://atendi.com.br/atendios/canais-de-entrada/qr-code-balcao/primeiro-pedido/videos/qr-code-balcao-primeiro-pedido.mp4
 ---
@@ -48,6 +48,24 @@ Na seção **Você vai**, escolha **Levar o pedido** ou **Consumir no local**, c
 
 Siga as instruções da forma escolhida. No exemplo de cartão online, a tela solicita número do cartão, validade, código CVC e nome impresso no cartão. Confira os dados do pedido e o total antes de tocar em **Enviar pedido**. Aguarde a resposta da tela antes de repetir o envio ou o pagamento.
 
+> **Nota:** Se a loja utilizar o WhatsApp para avisos de pedidos, uma notificação pode ser enviada para o telefone informado. Consulte as mensagens da loja para acompanhar os avisos disponíveis.
+
+### 5. Confira o pedido enviado
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/canais-de-entrada/qr-code-balcao/primeiro-pedido/imagens/05-pedido-enviado.webp" alt="Pedido 4008 enviado, aguardando confirmação, com macarrão e total de 6 reais e 50 centavos" width="499" />
+</div>
+
+Anote o número no topo do painel. No exemplo, o **Pedido 4008** mostra **Pedido enviado. Aguardando a confirmação.** A etapa **Enviado** está marcada; **Confirmado** e **Pronto** ainda aguardam atualização. Confira também o item e o **Total**: neste exemplo, o macarrão e o total aparecem com o valor de **6 reais e 50 centavos**.
+
+### 6. Reabra o carrinho para acompanhar
+
+<div align="center" className="flex justify-center">
+  <img src="https://atendi.com.br/atendios/canais-de-entrada/qr-code-balcao/primeiro-pedido/imagens/06-pedido-reaberto.webp" alt="Pedido 4008 reaberto aguardando confirmação, sem o item e com total zerado" width="499" />
+</div>
+
+Volte ao cardápio e toque no ícone do carrinho, indicado por **acompanhar pedido**, para consultar o último pedido enviado. Confira o número e a mensagem atual. No teste, ao reabrir o pedido 4008, o item não apareceu e o total passou a zero. Se houver divergência, peça à equipe para conferir o pedido e o pagamento antes de enviá-lo novamente.
+
 ## Resultado esperado
 
-Após enviar, confira a resposta apresentada e a identificação do pedido, se houver, para acompanhar o atendimento ou reconhecer a retirada. Se não houver confirmação, peça à equipe que localize o pedido e verifique o pagamento antes de tentar novamente.
+Após o envio, o painel mostra o número, os itens, os valores e a situação do pedido. Acompanhe a confirmação e a disponibilidade para retirada. A mensagem de envio, por si só, não confirma a aprovação do pagamento.
