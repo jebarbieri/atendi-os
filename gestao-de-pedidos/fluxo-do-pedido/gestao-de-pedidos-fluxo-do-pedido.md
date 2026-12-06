@@ -21,11 +21,21 @@ pagina_url: https://os.atendi.com.br/gestao-de-pedidos/fluxo-do-pedido/gestao-de
 video_url: https://atendi.com.br/atendios/gestao-de-pedidos/fluxo-do-pedido/videos/fluxo-do-pedido.mp4
 ---
 
-Todos os pedidos seguem o mesmo fluxo de gestão no Atendi OS. Tanto um pedido lançado pela equipe no balcão quanto um pedido feito pelo cliente na Loja Online ou pelo QR Code da mesa entram em **Pedidos em andamento**. Pelo número da comanda, a equipe acompanha os itens e depois consulta a venda finalizada.
+Todos os pedidos seguem o mesmo fluxo de gestão no Atendi OS. Pelo número da comanda, a equipe acompanha os itens desde a chegada do pedido até a entrega e depois consulta a venda finalizada.
 
-## Do recebimento à entrega
+## Onde os pedidos chegam
 
-Quando o pedido chega, o Atendi OS registra a comanda e encaminha os itens para as impressoras ou telas dos setores responsáveis, conforme a configuração da loja.
+O Atendi OS registra todos os pedidos na tela **Pedidos em andamento**, assim que chegam. É nessa tela que a equipe encontra tanto os pedidos lançados no balcão quanto os feitos pelos clientes na Loja Online, pelo QR Code da mesa ou em qualquer outro canal.
+
+![Tela Pedidos em andamento com as colunas Conta e Status da comanda 2002 em destaque](https://atendi.com.br/atendios/gestao-de-pedidos/fluxo-do-pedido/imagens/00-pedidos-em-andamento.webp)
+
+Na coluna **Conta**, localize o número da comanda. Na imagem, o exemplo é a comanda **2002**. Confira o item em **Produto** e a situação em **Status**.
+
+> **Nota de impressão**
+>
+> Assim que o pedido chega, o Atendi OS encaminha os itens para as impressoras e para as telas dos setores de produção (KDS), conforme a configuração da loja.
+
+## Do preparo à entrega
 
 ![Painel de produção com cartões de pedidos de balcão, Loja Online e QR Code Mesa](https://atendi.com.br/atendios/gestao-de-pedidos/fluxo-do-pedido/imagens/01-pedidos-de-varios-canais.webp)
 
