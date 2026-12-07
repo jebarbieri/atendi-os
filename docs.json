@@ -101,7 +101,8 @@
           {
             "group": "Gestão de Pedidos",
             "pages": [
-              "gestao-de-pedidos/fluxo-do-pedido/gestao-de-pedidos-fluxo-do-pedido"
+              "gestao-de-pedidos/fluxo-do-pedido/gestao-de-pedidos-fluxo-do-pedido",
+              "gestao-de-pedidos/acompanhar-a-fila-do-setor/gestao-de-pedidos-acompanhar-a-fila-do-setor"
             ]
           },
           {

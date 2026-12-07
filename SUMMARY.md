@@ -31,6 +31,7 @@
       * [Pedido pelo self-checkout](canais-de-entrada/self-checkout/primeiro-pedido/self-checkout-primeiro-pedido.md)
 * Gestão de Pedidos
   * [Fluxo do pedido](gestao-de-pedidos/fluxo-do-pedido/gestao-de-pedidos-fluxo-do-pedido.md)
+  * [Acompanhar a fila do setor](gestao-de-pedidos/acompanhar-a-fila-do-setor/gestao-de-pedidos-acompanhar-a-fila-do-setor.md)
 * Gestão + IA
   * [Em breve](gestao-ia/inicio.md)
 * Configurações Gerais
