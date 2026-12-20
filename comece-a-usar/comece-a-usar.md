@@ -38,7 +38,7 @@ Organize o catálogo com os produtos e serviços oferecidos pela sua empresa.
 
 </Card>
 
-<Card title="Cadastrar usuários e equipe" icon="users" horizontal>
+<Card title="Cadastrar usuários e equipe" icon="users" href="https://os.atendi.com.br/comece-a-usar/cadastrar-usuarios-e-equipe/alterar-permissoes/funcionarios-alterar-permissoes" horizontal>
 
 Cadastre as pessoas da equipe e organize seus acessos.
 

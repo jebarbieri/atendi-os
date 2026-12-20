@@ -8,6 +8,8 @@
   * [Finalize o pedido](experimente-o-atendi/finalize-o-pedido/atendi-os-finalize-o-pedido.md)
   * [Fim da experiência](experimente-o-atendi/confira-as-vendas-e-o-resultado-do-dia/atendi-os-confira-as-vendas-e-o-resultado-do-dia.md)
 * [Comece a usar](comece-a-usar/comece-a-usar.md)
+  * Cadastrar usuários e equipe
+    * [Como alterar as permissões de um funcionário](comece-a-usar/cadastrar-usuarios-e-equipe/alterar-permissoes/funcionarios-alterar-permissoes.md)
 * [Canais de Entrada](canais-de-entrada/canais-de-entrada-visao-geral.md)
   * Canais da Equipe
     * Ponto de Venda

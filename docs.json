@@ -33,7 +33,13 @@
           {
             "group": "Comece a usar",
             "pages": [
-              "comece-a-usar/comece-a-usar"
+              "comece-a-usar/comece-a-usar",
+              {
+                "group": "Cadastrar usuários e equipe",
+                "pages": [
+                  "comece-a-usar/cadastrar-usuarios-e-equipe/alterar-permissoes/funcionarios-alterar-permissoes"
+                ]
+              }
             ]
           },
           {
